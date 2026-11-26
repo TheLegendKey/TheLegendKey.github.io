@@ -1,0 +1,427 @@
+1
+00:00:00,367 --> 00:00:03,269
+That screech. Then a long, piercing tone.
+
+2
+00:00:03,269 --> 00:00:08,933
+If you've ever heard it on TV or radio, you know something serious is happening.
+
+3
+00:00:09,167 --> 00:00:13,506
+That's the Emergency Alert System, and every alert it sends carries a secret
+
+4
+00:00:13,506 --> 00:00:14,533
+three-letter code.
+
+5
+00:00:14,767 --> 00:00:19,082
+The code tells every TV station, radio station and weather radio what kind of
+
+6
+00:00:19,082 --> 00:00:22,500
+emergency it is, so they know whether to interrupt your show.
+
+7
+00:00:22,700 --> 00:00:27,283
+The system started in 1997, replacing the Emergency Broadcast System,
+
+8
+00:00:27,283 --> 00:00:31,733
+which itself replaced a Cold War system called CONELRAD, from 1951.
+
+9
+00:00:31,967 --> 00:00:34,300
+So let's go through every code.
+
+10
+00:00:35,067 --> 00:00:38,833
+EAN. The Emergency Action Notification.
+
+11
+00:00:39,067 --> 00:00:43,028
+This is the big one: a message from the President to the entire nation,
+
+12
+00:00:43,028 --> 00:00:44,367
+in a national emergency.
+
+13
+00:00:44,600 --> 00:00:49,903
+When it's sent, every station must interrupt whatever is on air and carry it.
+
+14
+00:00:49,903 --> 00:00:50,867
+No exceptions.
+
+15
+00:00:51,100 --> 00:00:53,740
+And here's the answer from last episode:
+
+16
+00:00:53,740 --> 00:00:57,700
+it has never been used for a real emergency. Only for tests.
+
+17
+00:00:57,900 --> 00:01:03,386
+But in 1971, it almost was. A teletype operator accidentally sent a real emergency
+
+18
+00:01:03,386 --> 00:01:07,333
+message instead of a test, with the codeword "hatefulness".
+
+19
+00:01:07,533 --> 00:01:13,200
+It took about 40 minutes to cancel. Luckily, many stations didn't believe it.
+
+20
+00:01:13,933 --> 00:01:19,300
+RWT, RMT and NPT. The tests.
+
+21
+00:01:19,533 --> 00:01:24,668
+RWT is the Required Weekly Test. Stations send and receive it every week,
+
+22
+00:01:24,668 --> 00:01:27,200
+often without any message on screen.
+
+23
+00:01:27,400 --> 00:01:33,033
+RMT is the Required Monthly Test, the one where you see "This is only a test" on TV.
+
+24
+00:01:33,267 --> 00:01:38,412
+And NPT is the National Periodic Test, a nationwide test sent by FEMA.
+
+25
+00:01:38,412 --> 00:01:41,867
+The first nationwide test was in November 2011.
+
+26
+00:01:42,100 --> 00:01:44,982
+In October 2023, a national test hit TVs,
+
+27
+00:01:44,982 --> 00:01:49,200
+radios and almost every phone in America at the same moment.
+
+28
+00:01:49,967 --> 00:01:53,000
+TOR. Tornado warning.
+
+29
+00:01:53,233 --> 00:01:57,006
+TOR means a tornado has been spotted, or detected on radar,
+
+30
+00:01:57,006 --> 00:01:59,500
+and you need to take shelter right now.
+
+31
+00:01:59,733 --> 00:02:06,743
+And here's a hidden pattern. Many weather codes end in A or W. A means watch.
+
+32
+00:02:06,743 --> 00:02:08,200
+W means warning.
+
+33
+00:02:08,433 --> 00:02:11,647
+A watch means conditions are right for it to happen.
+
+34
+00:02:11,647 --> 00:02:14,367
+A warning means it's happening, or about to.
+
+35
+00:02:14,600 --> 00:02:19,154
+Tornado warnings are one of the alerts most likely to interrupt your TV,
+
+36
+00:02:19,154 --> 00:02:22,000
+and to wake up a NOAA Weather Radio at 3 a.m.
+
+37
+00:02:22,733 --> 00:02:27,167
+SVR and FFW. Storms and floods.
+
+38
+00:02:27,400 --> 00:02:32,600
+SVR is a severe thunderstorm warning: damaging winds, or large hail.
+
+39
+00:02:32,833 --> 00:02:38,710
+FFW is a flash flood warning. And floods are one of the deadliest weather threats in
+
+40
+00:02:38,710 --> 00:02:39,200
+the US.
+
+41
+00:02:39,433 --> 00:02:43,713
+The National Weather Service slogan is: turn around, don't drown.
+
+42
+00:02:43,713 --> 00:02:47,467
+Just 30 centimeters of moving water can sweep away a car.
+
+43
+00:02:47,700 --> 00:02:53,021
+There are also codes for hurricanes, HUW, winter storms, WSW,
+
+44
+00:02:53,021 --> 00:02:58,167
+and newer ones for extreme wind, EWW, and storm surge, SSW.
+
+45
+00:02:58,933 --> 00:03:02,500
+CAE. Child abduction emergency.
+
+46
+00:03:02,733 --> 00:03:07,343
+CAE is the code for an AMBER Alert, sent when police believe a child has been
+
+47
+00:03:07,343 --> 00:03:08,900
+abducted and is in danger.
+
+48
+00:03:09,100 --> 00:03:14,600
+It's named after Amber Hagerman, a nine-year-old girl abducted in Texas in 1996.
+
+49
+00:03:14,800 --> 00:03:19,500
+AMBER also stands for America's Missing: Broadcast Emergency Response.
+
+50
+00:03:19,700 --> 00:03:24,795
+And a newer code, BLU, is a Blue Alert, for when a police officer has been killed,
+
+51
+00:03:24,795 --> 00:03:28,833
+seriously hurt, or is missing, and the suspect is still at large.
+
+52
+00:03:29,600 --> 00:03:35,367
+CEM, EVI and SPW. Civil emergencies.
+
+53
+00:03:35,567 --> 00:03:39,749
+CEM is a civil emergency message, for serious threats that aren't weather,
+
+54
+00:03:39,749 --> 00:03:42,067
+like a terrorist attack or a dam failure.
+
+55
+00:03:42,300 --> 00:03:47,133
+EVI means evacuate immediately. Leave the area now.
+
+56
+00:03:47,333 --> 00:03:50,814
+And SPW means the opposite: shelter in place.
+
+57
+00:03:50,814 --> 00:03:55,300
+Stay inside, close the windows, and wait for instructions.
+
+58
+00:03:55,533 --> 00:04:01,463
+There are codes for hazardous materials, HMW, nuclear plant emergencies, NUW,
+
+59
+00:04:01,463 --> 00:04:04,467
+and even law enforcement warnings, LEW.
+
+60
+00:04:05,200 --> 00:04:10,000
+TSW and EQW. Tsunamis and earthquakes.
+
+61
+00:04:10,233 --> 00:04:16,062
+TSW is a tsunami warning: a dangerous wave is possible, so move to high ground,
+
+62
+00:04:16,062 --> 00:04:16,800
+or inland.
+
+63
+00:04:17,000 --> 00:04:20,710
+EQW is an earthquake warning. And on the US West Coast,
+
+64
+00:04:20,710 --> 00:04:25,567
+ShakeAlert can now send phone alerts seconds before the shaking arrives.
+
+65
+00:04:25,800 --> 00:04:30,151
+Seconds sound small, but they're enough to drop, cover, and hold on,
+
+66
+00:04:30,151 --> 00:04:31,367
+or to stop a train.
+
+67
+00:04:32,100 --> 00:04:36,633
+And finally, the sound itself. Why does it screech?
+
+68
+00:04:36,867 --> 00:04:41,913
+That screech is data. It's digital code sent as sound, three times in a row,
+
+69
+00:04:41,913 --> 00:04:45,300
+carrying the event code, the location and the time.
+
+70
+00:04:45,533 --> 00:04:51,752
+Then comes the attention signal: two tones, 853 and 960 hertz, played together,
+
+71
+00:04:51,752 --> 00:04:56,633
+for 8 to 25 seconds. It's designed to be impossible to ignore.
+
+72
+00:04:56,867 --> 00:05:01,989
+Then the voice message. And to finish, three short bursts of data that mean:
+
+73
+00:05:01,989 --> 00:05:03,000
+end of message.
+
+74
+00:05:03,233 --> 00:05:05,697
+And because the tones trigger real equipment,
+
+75
+00:05:05,697 --> 00:05:09,967
+it's against the law in the US to play them on TV or radio for fun, or in ads.
+
+76
+00:05:10,733 --> 00:05:12,885
+Other countries have their own systems,
+
+77
+00:05:12,885 --> 00:05:15,533
+and many now send alerts straight to your phone.
+
+78
+00:05:15,767 --> 00:05:20,329
+In the UK, the first national phone alert test went off at 3 p.m.
+
+79
+00:05:20,329 --> 00:05:24,400
+on the 23rd of April, 2023, on millions of phones at once.
+
+80
+00:05:24,633 --> 00:05:29,951
+The European Union required every member country to be able to send alerts to mobile
+
+81
+00:05:29,951 --> 00:05:30,900
+phones by 2022.
+
+82
+00:05:31,100 --> 00:05:36,438
+In Japan, J-Alert warns of earthquakes, tsunamis, and even missile launches,
+
+83
+00:05:36,438 --> 00:05:38,967
+through loudspeakers, TV and phones.
+
+84
+00:05:39,167 --> 00:05:42,347
+In Russia, a long siren means "Attention everyone!",
+
+85
+00:05:42,347 --> 00:05:45,833
+the signal to switch on the TV or radio for instructions.
+
+86
+00:05:46,033 --> 00:05:50,570
+Mexico City has had a public earthquake early warning since the early 1990s,
+
+87
+00:05:50,570 --> 00:05:52,600
+with loudspeakers across the city.
+
+88
+00:05:52,833 --> 00:05:58,667
+In Brazil, the civil defense sends alerts by text message, from the number 40199.
+
+89
+00:05:58,900 --> 00:06:02,902
+In India, nationwide test alerts flashed on phones in 2023.
+
+90
+00:06:02,902 --> 00:06:05,616
+And after the 2004 Indian Ocean tsunami,
+
+91
+00:06:05,616 --> 00:06:10,500
+countries from Indonesia to Kenya built a shared tsunami warning system.
+
+92
+00:06:11,233 --> 00:06:13,133
+So here's the catch.
+
+93
+00:06:13,367 --> 00:06:17,167
+Alert systems are only as good as the people pressing the buttons.
+
+94
+00:06:17,400 --> 00:06:21,684
+In January 2018, everyone in Hawaii got this on their phones:
+
+95
+00:06:21,684 --> 00:06:26,459
+"Ballistic missile threat inbound to Hawaii. Seek immediate shelter.
+
+96
+00:06:26,459 --> 00:06:27,933
+This is not a drill."
+
+97
+00:06:28,133 --> 00:06:32,933
+It was a mistake. And it took 38 minutes to send the correction.
+
+98
+00:06:33,133 --> 00:06:38,117
+So take every alert seriously, but check official sources, like your local news,
+
+99
+00:06:38,117 --> 00:06:42,167
+or the National Weather Service. And never ignore a real warning.
+
+100
+00:06:43,267 --> 00:06:49,033
+That's every emergency alert code. Now, here's what's coming up in the next episode.
+
+101
+00:06:49,233 --> 00:06:53,770
+Next time, we're looking down, at the spray-painted lines and little flags on
+
+102
+00:06:53,770 --> 00:06:55,067
+sidewalks and streets.
+
+103
+00:06:55,300 --> 00:07:00,922
+Red, orange, yellow, green, blue. Each color marks something buried underground,
+
+104
+00:07:00,922 --> 00:07:03,733
+and hitting the wrong one can be deadly.
+
+105
+00:07:03,933 --> 00:07:09,444
+And one color doesn't mark anything buried at all. Do you know what pink means?
+
+106
+00:07:09,444 --> 00:07:11,467
+Find out in the next episode.
+
+107
+00:07:12,233 --> 00:07:17,767
+That's a wrap on emergency alerts. Thanks for watching, and stay safe out there.

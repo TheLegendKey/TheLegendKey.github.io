@@ -1,0 +1,635 @@
+1
+00:00:00,367 --> 00:00:06,767
+Red, yellow, green, blue, and even purple. Pipes come in a lot of colors.
+
+2
+00:00:06,967 --> 00:00:12,267
+And those colors aren't decoration. Each one tells you what's flowing inside.
+
+3
+00:00:12,467 --> 00:00:15,258
+Next time you're in a parking garage, look up.
+
+4
+00:00:15,258 --> 00:00:19,567
+Those red pipes on the ceiling are there for one very important reason.
+
+5
+00:00:19,800 --> 00:00:24,537
+In basements, boiler rooms and factories, you'll find a whole rainbow of them,
+
+6
+00:00:24,537 --> 00:00:25,933
+with labels and arrows.
+
+7
+00:00:26,167 --> 00:00:30,200
+And under the street, there's a second color code for the pipes buried in the
+
+8
+00:00:30,200 --> 00:00:30,567
+ground.
+
+9
+00:00:30,800 --> 00:00:34,762
+Some of these colors are harmless. Others mean fire, gas,
+
+10
+00:00:34,762 --> 00:00:37,333
+or chemicals that can burn your skin.
+
+11
+00:00:37,567 --> 00:00:40,485
+And one of them carries water that looks perfectly clean,
+
+12
+00:00:40,485 --> 00:00:42,533
+but could make you sick if you drank it.
+
+13
+00:00:42,733 --> 00:00:47,781
+Most of what you'll see here comes from the American standard, called ANSI A13.1.
+
+14
+00:00:47,781 --> 00:00:51,333
+Other countries do it differently, and we'll get to that.
+
+15
+00:00:51,567 --> 00:00:55,600
+So let's go through every color, and what each one actually means.
+
+16
+00:00:56,367 --> 00:01:00,433
+Let's start with red. Red means fire protection.
+
+17
+00:01:00,667 --> 00:01:04,715
+Those red pipes in parking garages feed the sprinkler system.
+
+18
+00:01:04,715 --> 00:01:07,967
+They're full of water, ready to go, all the time.
+
+19
+00:01:08,167 --> 00:01:13,532
+When a fire heats a sprinkler head, a small glass bulb bursts, and water sprays out.
+
+20
+00:01:13,532 --> 00:01:16,533
+Only from that one head, not the whole ceiling.
+
+21
+00:01:16,767 --> 00:01:22,078
+In cold garages, the pipes are often dry, filled with air so they can't freeze.
+
+22
+00:01:22,078 --> 00:01:24,700
+Water only rushes in when a head opens.
+
+23
+00:01:24,933 --> 00:01:29,042
+Under the American standard, red pipes get labels with white letters,
+
+24
+00:01:29,042 --> 00:01:31,067
+like FIRE SPRINKLER or FIRE WATER.
+
+25
+00:01:31,300 --> 00:01:34,663
+Outside, the system ends at a fire department connection,
+
+26
+00:01:34,663 --> 00:01:37,200
+where a fire truck can pump in extra water.
+
+27
+00:01:37,433 --> 00:01:42,166
+In tall buildings, firefighters also hook their hoses to red standpipes in the
+
+28
+00:01:42,166 --> 00:01:42,833
+stairwells.
+
+29
+00:01:43,067 --> 00:01:49,333
+At home, though, red usually means something else. Red PEX tubing carries hot water.
+
+30
+00:01:49,533 --> 00:01:53,773
+And one rule for everyone: never hang anything from a sprinkler pipe.
+
+31
+00:01:53,773 --> 00:01:55,800
+They aren't built to hold weight.
+
+32
+00:01:56,567 --> 00:02:01,833
+Yellow. Yellow means flammable. Usually, gas.
+
+33
+00:02:02,067 --> 00:02:07,162
+Under the American standard, yellow covers flammable fluids, like natural gas,
+
+34
+00:02:07,162 --> 00:02:08,533
+propane and gasoline.
+
+35
+00:02:08,767 --> 00:02:13,011
+The labels use black letters, because black on yellow is one of the easiest
+
+36
+00:02:13,011 --> 00:02:14,200
+combinations to read.
+
+37
+00:02:14,400 --> 00:02:19,067
+Outside a lot of homes, the gas pipe coming out of the meter is painted yellow.
+
+38
+00:02:19,267 --> 00:02:22,843
+Inside, flexible gas tubing usually has a yellow jacket,
+
+39
+00:02:22,843 --> 00:02:25,333
+so nobody mistakes it for a water line.
+
+40
+00:02:25,567 --> 00:02:30,464
+Under the street, gas mains are often bright yellow plastic, in North America,
+
+41
+00:02:30,464 --> 00:02:32,033
+the UK and across Europe.
+
+42
+00:02:32,267 --> 00:02:37,983
+Smell rotten eggs near a gas pipe? That's the odor added to the gas on purpose.
+
+43
+00:02:37,983 --> 00:02:40,733
+Get out first, then call from outside.
+
+44
+00:02:40,967 --> 00:02:44,422
+And never dig without checking for buried lines first.
+
+45
+00:02:44,422 --> 00:02:46,533
+Hitting a gas main can be deadly.
+
+46
+00:02:47,300 --> 00:02:50,602
+Orange. Orange means toxic or corrosive.
+
+47
+00:02:50,602 --> 00:02:54,233
+Stuff that can burn your skin or poison you.
+
+48
+00:02:54,433 --> 00:02:58,090
+In factories and treatment plants, orange pipes carry acids,
+
+49
+00:02:58,090 --> 00:03:00,833
+caustic chemicals and other dangerous fluids.
+
+50
+00:03:01,033 --> 00:03:05,480
+Their labels use black letters too, and the tanks they come from carry hazard
+
+51
+00:03:05,480 --> 00:03:06,000
+warnings.
+
+52
+00:03:06,200 --> 00:03:11,065
+If an orange pipe is leaking, don't touch the puddle, and don't try to fix it.
+
+53
+00:03:11,065 --> 00:03:12,500
+Get away and report it.
+
+54
+00:03:12,700 --> 00:03:16,008
+In the UK, orange means something completely different:
+
+55
+00:03:16,008 --> 00:03:18,533
+electrical services and ventilation ducts.
+
+56
+00:03:18,733 --> 00:03:23,467
+And in some homes, the orange pipe on the ceiling is plastic fire sprinkler pipe.
+
+57
+00:03:23,700 --> 00:03:29,277
+Under the street, orange plastic ducts usually carry fiber optic and phone cables.
+
+58
+00:03:29,277 --> 00:03:30,433
+No liquid at all.
+
+59
+00:03:31,200 --> 00:03:35,287
+Brown. Brown means combustible. Liquids that burn,
+
+60
+00:03:35,287 --> 00:03:38,067
+but are harder to ignite than gas.
+
+61
+00:03:38,267 --> 00:03:42,200
+Think diesel fuel, heating oil and lubricating oil.
+
+62
+00:03:42,433 --> 00:03:47,467
+You'll find brown pipes running to backup generators, boilers and big engines.
+
+63
+00:03:47,700 --> 00:03:52,400
+Brown pipes get white letters, like DIESEL FUEL, or FUEL OIL SUPPLY.
+
+64
+00:03:52,633 --> 00:03:57,900
+In the UK and Australia, brown means oil too, so this one is pretty consistent.
+
+65
+00:03:58,100 --> 00:04:03,062
+Brown and yellow are close cousins. Yellow catches fire easily.
+
+66
+00:04:03,062 --> 00:04:05,267
+Brown needs a lot more heat.
+
+67
+00:04:06,000 --> 00:04:10,500
+Green. Under the American standard, green means water.
+
+68
+00:04:10,733 --> 00:04:15,667
+That includes drinking water, cooling water, and the water that feeds a boiler.
+
+69
+00:04:15,900 --> 00:04:20,700
+Green labels have white letters, like POTABLE WATER, or CHILLED WATER RETURN.
+
+70
+00:04:20,933 --> 00:04:25,549
+In the UK, Russia, China and much of Europe, green means water too.
+
+71
+00:04:25,549 --> 00:04:29,200
+It's one of the most common pipe colors in the world.
+
+72
+00:04:29,433 --> 00:04:33,667
+But underground in the US, a green plastic pipe is usually the sewer.
+
+73
+00:04:33,900 --> 00:04:36,998
+So inside a building, green means clean water.
+
+74
+00:04:36,998 --> 00:04:40,500
+Under the street, it often means the exact opposite.
+
+75
+00:04:40,700 --> 00:04:45,867
+Same color, two very different jobs. That's why the label matters.
+
+76
+00:04:46,600 --> 00:04:50,733
+Blue. And blue is where things get confusing.
+
+77
+00:04:50,967 --> 00:04:54,017
+On the American standard, blue means compressed air,
+
+78
+00:04:54,017 --> 00:04:57,067
+the kind that powers tools in garages and factories.
+
+79
+00:04:57,300 --> 00:05:00,600
+In the UK, light blue means air as well.
+
+80
+00:05:00,833 --> 00:05:04,342
+But under the street, blue usually means drinking water.
+
+81
+00:05:04,342 --> 00:05:09,167
+Blue plastic water mains are standard in the UK, and common in North America.
+
+82
+00:05:09,400 --> 00:05:14,667
+At home, blue PEX tubing carries cold water, right next to the red one for hot.
+
+83
+00:05:14,867 --> 00:05:19,200
+And in Japan, blue is the color for water pipes inside buildings.
+
+84
+00:05:19,400 --> 00:05:24,084
+Compressed air might sound harmless, but it can blast debris into your eyes,
+
+85
+00:05:24,084 --> 00:05:27,967
+or even push air into your skin. Treat blue pipes with respect.
+
+86
+00:05:28,733 --> 00:05:32,567
+Purple. This is the one that could make you sick.
+
+87
+00:05:32,800 --> 00:05:37,496
+Purple pipes carry reclaimed water. That's wastewater that's been treated,
+
+88
+00:05:37,496 --> 00:05:39,400
+but not to drinking standards.
+
+89
+00:05:39,600 --> 00:05:43,285
+It's used to water parks, golf courses and highway medians,
+
+90
+00:05:43,285 --> 00:05:46,533
+to flush toilets in some buildings, and for cooling.
+
+91
+00:05:46,767 --> 00:05:51,060
+It looks crystal clear, but it can still carry germs and chemicals that can make you
+
+92
+00:05:51,060 --> 00:05:52,133
+sick if you drink it.
+
+93
+00:05:52,367 --> 00:05:56,790
+That's why purple taps and sprinklers come with signs: RECLAIMED WATER,
+
+94
+00:05:56,790 --> 00:05:57,600
+DO NOT DRINK.
+
+95
+00:05:57,800 --> 00:06:01,850
+Plumbers have to keep purple pipes completely separate from drinking water,
+
+96
+00:06:01,850 --> 00:06:03,200
+so the two can never mix.
+
+97
+00:06:03,400 --> 00:06:06,541
+In Australia, recycled water pipes are lilac.
+
+98
+00:06:06,541 --> 00:06:11,567
+And in the UK, reclaimed water pipes are often black with green stripes.
+
+99
+00:06:11,800 --> 00:06:16,235
+Meanwhile, the British standard uses violet for acids and alkalis.
+
+100
+00:06:16,235 --> 00:06:20,133
+So purple in a British factory means chemicals, not water.
+
+101
+00:06:20,367 --> 00:06:23,917
+If you see purple, don't drink from it, don't fill bottles from it,
+
+102
+00:06:23,917 --> 00:06:26,567
+and keep kids and pets away from those sprinklers.
+
+103
+00:06:27,333 --> 00:06:31,933
+White. White plastic pipe is everywhere in modern homes.
+
+104
+00:06:32,167 --> 00:06:36,136
+In North America, white PVC is mostly used for drains and vents,
+
+105
+00:06:36,136 --> 00:06:39,733
+carrying waste water away from sinks, showers and toilets.
+
+106
+00:06:39,967 --> 00:06:43,667
+It's also common for lawn sprinkler lines and pool plumbing.
+
+107
+00:06:43,900 --> 00:06:46,465
+White PEX can carry either hot or cold water,
+
+108
+00:06:46,465 --> 00:06:49,600
+so you have to follow the line to know which one it is.
+
+109
+00:06:49,833 --> 00:06:53,334
+Under the American standard, white is a user-defined color,
+
+110
+00:06:53,334 --> 00:06:55,767
+so each company can decide what it means.
+
+111
+00:06:56,000 --> 00:07:00,307
+So at home, a white pipe is most likely a drain or a water line.
+
+112
+00:07:00,307 --> 00:07:03,067
+In a factory, you need to read the label.
+
+113
+00:07:03,800 --> 00:07:06,033
+And finally, black.
+
+114
+00:07:06,267 --> 00:07:12,800
+Black plastic pipe is ABS. It does the same job as white PVC: drains and vents.
+
+115
+00:07:13,000 --> 00:07:16,719
+But black metal pipe in a basement is often black iron.
+
+116
+00:07:16,719 --> 00:07:20,100
+And in many homes, black iron carries natural gas.
+
+117
+00:07:20,300 --> 00:07:23,172
+So never assume a black metal pipe is water.
+
+118
+00:07:23,172 --> 00:07:28,133
+If it runs to the furnace, the stove or the water heater, it's probably gas.
+
+119
+00:07:28,367 --> 00:07:33,170
+Big black plastic pipes outside are usually polyethylene, used for drainage,
+
+120
+00:07:33,170 --> 00:07:35,067
+culverts and some water mains.
+
+121
+00:07:35,300 --> 00:07:39,809
+And if you see gray plastic pipe, it's usually not plumbing at all.
+
+122
+00:07:39,809 --> 00:07:42,433
+It's electrical conduit, full of wires.
+
+123
+00:07:42,633 --> 00:07:46,705
+Black, white and gray are all user-defined in the American standard,
+
+124
+00:07:46,705 --> 00:07:48,800
+so the label is what really counts.
+
+125
+00:07:49,533 --> 00:07:53,167
+Now let's look at how the rest of the world colors its pipes.
+
+126
+00:07:53,367 --> 00:07:58,675
+In the UK and Australia, green is water, light blue is air, yellow ochre is gas,
+
+127
+00:07:58,675 --> 00:08:00,333
+and silver gray is steam.
+
+128
+00:08:00,567 --> 00:08:04,661
+In Germany, red doesn't mean fire. Red means steam.
+
+129
+00:08:04,661 --> 00:08:08,433
+Water is green, and flammable gases are yellow.
+
+130
+00:08:08,667 --> 00:08:14,333
+Russia is similar: green for water, red for steam, blue for air, and yellow for gas.
+
+131
+00:08:14,567 --> 00:08:19,433
+China uses green for water, red for steam, and yellow for gases as well.
+
+132
+00:08:19,667 --> 00:08:24,867
+Japan goes its own way: blue for water, dark red for steam, and white for air.
+
+133
+00:08:25,067 --> 00:08:29,453
+In Brazil, red is for firefighting, green for water, white for steam,
+
+134
+00:08:29,453 --> 00:08:31,233
+and blue for compressed air.
+
+135
+00:08:31,433 --> 00:08:34,458
+South Africa and India use their own national codes,
+
+136
+00:08:34,458 --> 00:08:37,367
+and red pipes are kept for firefighting there too.
+
+137
+00:08:37,600 --> 00:08:41,733
+So if you travel, or work abroad, never trust the color alone.
+
+138
+00:08:42,467 --> 00:08:44,367
+So here's the catch.
+
+139
+00:08:44,600 --> 00:08:48,667
+Under the American standard, the color is only half the story.
+
+140
+00:08:48,667 --> 00:08:50,767
+The label is what really counts.
+
+141
+00:08:51,000 --> 00:08:55,500
+Every label names what's inside, and an arrow shows which way it flows.
+
+142
+00:08:55,733 --> 00:09:00,602
+Labels go next to valves, on both sides of a wall, at every change of direction,
+
+143
+00:09:00,602 --> 00:09:02,367
+and along long straight runs.
+
+144
+00:09:02,600 --> 00:09:07,640
+But older buildings, many homes, and lots of countries don't follow any code at all.
+
+145
+00:09:07,640 --> 00:09:10,400
+Some pipes are just painted to match the wall.
+
+146
+00:09:10,633 --> 00:09:15,322
+And every year in the US, buried utility lines get hit around two hundred thousand
+
+147
+00:09:15,322 --> 00:09:18,067
+times, often by people who dug without checking.
+
+148
+00:09:18,267 --> 00:09:23,189
+So before you cut, drill or dig, find out what's really in there.
+
+149
+00:09:23,189 --> 00:09:28,567
+In the US, call 811. Anywhere else, contact your local utility locator.
+
+150
+00:09:28,800 --> 00:09:33,350
+And if a pipe has no label, treat it as dangerous until someone who knows says
+
+151
+00:09:33,350 --> 00:09:33,933
+otherwise.
+
+152
+00:09:35,033 --> 00:09:40,067
+That's every pipe color. Now, here's what's coming up in the next episode.
+
+153
+00:09:40,300 --> 00:09:43,099
+Next time, we're looking at distress signals.
+
+154
+00:09:43,099 --> 00:09:46,333
+The signals people use when they're in real trouble.
+
+155
+00:09:46,567 --> 00:09:52,407
+SOS, Mayday, flares, smoke and flags. And one distress signal you can make with
+
+156
+00:09:52,407 --> 00:09:54,033
+nothing but your arms.
+
+157
+00:09:54,233 --> 00:09:58,567
+Do you know which one it is? Find out in the next episode.
+
+158
+00:09:59,300 --> 00:10:03,552
+And that's every color covered. Thanks a lot for watching, and remember:
+
+159
+00:10:03,552 --> 00:10:06,800
+if you're not sure what's inside a pipe, don't open it.

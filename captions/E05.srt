@@ -1,0 +1,491 @@
+1
+00:00:00,367 --> 00:00:05,755
+Tan, red, blue, yellow, green. Open the fuse box in almost any car,
+
+2
+00:00:05,755 --> 00:00:09,133
+and you'll find a little rainbow of fuses.
+
+3
+00:00:09,367 --> 00:00:12,467
+And every color means a different number of amps.
+
+4
+00:00:12,667 --> 00:00:17,434
+That color code is the same in cars from Detroit to Tokyo, so once you learn it,
+
+5
+00:00:17,434 --> 00:00:19,400
+you can read almost any fuse box.
+
+6
+00:00:19,600 --> 00:00:24,346
+A fuse is a deliberate weak link. A thin strip of metal that melts if too much
+
+7
+00:00:24,346 --> 00:00:25,867
+current flows through it.
+
+8
+00:00:26,100 --> 00:00:31,520
+And here's what most people get wrong. A fuse isn't really there to protect your
+
+9
+00:00:31,520 --> 00:00:34,433
+radio or your lights. It protects the wire.
+
+10
+00:00:34,667 --> 00:00:37,886
+Because a wire carrying too much current gets hot.
+
+11
+00:00:37,886 --> 00:00:41,233
+Hot enough to melt its insulation, and start a fire.
+
+12
+00:00:41,433 --> 00:00:45,000
+And that's why one very common swap is so dangerous.
+
+13
+00:00:45,200 --> 00:00:47,500
+So let's go through every color.
+
+14
+00:00:48,233 --> 00:00:53,533
+Let's start with the smallest ones. Black, gray, violet and pink.
+
+15
+00:00:53,767 --> 00:00:58,933
+Black is 1 amp, gray is 2, violet is 3, and pink is 4.
+
+16
+00:00:59,133 --> 00:01:02,568
+These protect tiny circuits that barely use any power,
+
+17
+00:01:02,568 --> 00:01:04,667
+like sensors and control modules.
+
+18
+00:01:04,900 --> 00:01:09,767
+Plenty of cars don't use them at all, so don't worry if you can't find one in yours.
+
+19
+00:01:09,967 --> 00:01:12,856
+Every blade fuse also has its rating printed on top,
+
+20
+00:01:12,856 --> 00:01:15,133
+so you can always double-check the color.
+
+21
+00:01:15,367 --> 00:01:19,533
+And the body is see-through, so you can look right at the metal strip inside.
+
+22
+00:01:19,767 --> 00:01:22,833
+If the strip is broken, the fuse is blown.
+
+23
+00:01:23,600 --> 00:01:26,567
+Tan. 5 amps.
+
+24
+00:01:26,767 --> 00:01:30,634
+It's for low-power circuits, like dashboard lights, gauges,
+
+25
+00:01:30,634 --> 00:01:32,667
+sensors and some control units.
+
+26
+00:01:32,867 --> 00:01:35,393
+Some tan fuses look beige, or light brown,
+
+27
+00:01:35,393 --> 00:01:38,400
+which makes them easy to mix up with the next one.
+
+28
+00:01:38,633 --> 00:01:43,500
+If a 5 amp fuse blows, your gauges or a warning light might suddenly go dark.
+
+29
+00:01:43,733 --> 00:01:47,357
+To find the right fuse, check the chart on the fuse box lid,
+
+30
+00:01:47,357 --> 00:01:48,867
+or in the owner's manual.
+
+31
+00:01:49,067 --> 00:01:53,781
+And most cars have two fuse boxes: one inside, often under the dashboard,
+
+32
+00:01:53,781 --> 00:01:55,267
+and one under the hood.
+
+33
+00:01:56,000 --> 00:01:59,600
+Brown. 7.5 amps.
+
+34
+00:01:59,833 --> 00:02:04,900
+You'll find it on interior lights, power mirrors, alarms and some lighting circuits.
+
+35
+00:02:05,100 --> 00:02:10,133
+It's the in-between size, for circuits that need a bit more than 5 amps, but not 10.
+
+36
+00:02:10,367 --> 00:02:14,207
+Dome light and mirrors both stopped working at the same time?
+
+37
+00:02:14,207 --> 00:02:16,600
+A brown fuse is a good place to start.
+
+38
+00:02:16,833 --> 00:02:21,300
+Pull it out with the little plastic puller, usually clipped inside the fuse box.
+
+39
+00:02:21,533 --> 00:02:24,133
+And always switch the car off first.
+
+40
+00:02:24,867 --> 00:02:30,433
+Red. 10 amps. One of the most common fuses you'll find.
+
+41
+00:02:30,633 --> 00:02:34,081
+Red fuses often protect the radio, the brake lights,
+
+42
+00:02:34,081 --> 00:02:36,733
+USB ports and lots of small accessories.
+
+43
+00:02:36,967 --> 00:02:42,667
+Radio suddenly dead, but everything else works? Check for a blown red fuse.
+
+44
+00:02:42,900 --> 00:02:47,900
+Brake lights out? It could be the bulbs, but it could also be the fuse.
+
+45
+00:02:48,133 --> 00:02:54,133
+But careful: on the big maxi fuses, red doesn't mean 10 amps. It means 50.
+
+46
+00:02:54,367 --> 00:03:00,152
+Micro, low-profile, mini and regular blade fuses all share the same colors.
+
+47
+00:03:00,152 --> 00:03:02,467
+Maxi fuses use their own code.
+
+48
+00:03:03,233 --> 00:03:06,333
+Blue. 15 amps.
+
+49
+00:03:06,567 --> 00:03:10,209
+Blue is common on the horn, the wipers, the fuel pump,
+
+50
+00:03:10,209 --> 00:03:12,300
+and power outlets in many cars.
+
+51
+00:03:12,533 --> 00:03:17,200
+Horn not working? That's a classic blown 15 amp fuse.
+
+52
+00:03:17,433 --> 00:03:21,800
+But a blown fuse is a symptom. Something made it blow.
+
+53
+00:03:22,000 --> 00:03:26,126
+If a brand new fuse blows straight away, there's probably a short circuit,
+
+54
+00:03:26,126 --> 00:03:27,967
+and the car needs a proper check.
+
+55
+00:03:28,200 --> 00:03:30,571
+You can even test a fuse without pulling it,
+
+56
+00:03:30,571 --> 00:03:33,967
+by touching a test light to the two little metal points on top.
+
+57
+00:03:34,733 --> 00:03:37,733
+Yellow. 20 amps.
+
+58
+00:03:37,933 --> 00:03:41,685
+Yellow often feeds the 12 volt socket, the old cigarette lighter,
+
+59
+00:03:41,685 --> 00:03:44,167
+plus things like seat heaters and sunroofs.
+
+60
+00:03:44,367 --> 00:03:48,534
+Plug in a cooler, an inverter and a phone charger at the same time,
+
+61
+00:03:48,534 --> 00:03:50,400
+and that 20 amp fuse can blow.
+
+62
+00:03:50,633 --> 00:03:55,067
+That's the fuse doing its job, protecting the wire behind the dashboard.
+
+63
+00:03:55,267 --> 00:03:59,044
+And here's the swap that can start a fire: putting in a bigger fuse,
+
+64
+00:03:59,044 --> 00:04:00,933
+because the old one keeps blowing.
+
+65
+00:04:01,133 --> 00:04:05,819
+The bigger fuse won't blow, but the wire behind it was never made for that much
+
+66
+00:04:05,819 --> 00:04:09,733
+current. It heats up, the insulation melts, and it can catch fire.
+
+67
+00:04:09,967 --> 00:04:15,700
+So always replace a fuse with the exact same rating. Same number, same color.
+
+68
+00:04:16,433 --> 00:04:22,533
+Clear. Sometimes called natural, or white. 25 amps.
+
+69
+00:04:22,767 --> 00:04:27,500
+You'll find it on power windows, the heater fan, and the rear window defroster.
+
+70
+00:04:27,733 --> 00:04:32,067
+These all use motors or heating elements, and those draw a lot of current.
+
+71
+00:04:32,300 --> 00:04:37,900
+Window stuck halfway down in the rain? A 25 amp fuse could be the culprit.
+
+72
+00:04:38,133 --> 00:04:42,633
+And because it's see-through, a blown clear fuse is especially easy to spot.
+
+73
+00:04:43,400 --> 00:04:46,400
+Green. 30 amps.
+
+74
+00:04:46,633 --> 00:04:50,791
+Green handles bigger loads, like power seats, the blower motor,
+
+75
+00:04:50,791 --> 00:04:53,167
+amplifiers and some window circuits.
+
+76
+00:04:53,367 --> 00:04:58,067
+Many 30 amp circuits live in the fuse box under the hood, close to the battery.
+
+77
+00:04:58,267 --> 00:05:02,057
+If you ever add an accessory yourself, put a fuse on the new wire,
+
+78
+00:05:02,057 --> 00:05:04,067
+as close to the battery as you can.
+
+79
+00:05:04,267 --> 00:05:07,967
+That way, the whole length of the new wire is protected.
+
+80
+00:05:08,733 --> 00:05:12,833
+And finally, orange. 40 amps.
+
+81
+00:05:13,067 --> 00:05:17,713
+Orange blade fuses protect big loads, like the radiator cooling fan and the
+
+82
+00:05:17,713 --> 00:05:18,767
+anti-lock brakes.
+
+83
+00:05:19,000 --> 00:05:23,506
+Above that, cars switch to bigger fuses: maxi fuses, cartridge fuses,
+
+84
+00:05:23,506 --> 00:05:26,967
+and bolt-in fuses that handle a hundred amps or more.
+
+85
+00:05:27,167 --> 00:05:29,536
+Some electric cars even have pyro fuses,
+
+86
+00:05:29,536 --> 00:05:34,333
+which use a tiny explosive charge to cut off the high-voltage battery in a crash.
+
+87
+00:05:34,567 --> 00:05:37,367
+Fuses this big are a job for a mechanic.
+
+88
+00:05:38,133 --> 00:05:40,830
+The blade fuse color code is international,
+
+89
+00:05:40,830 --> 00:05:45,533
+so a red 10 amp fuse is the same in a car in Japan, Brazil or South Africa.
+
+90
+00:05:45,733 --> 00:05:48,781
+But fuses in homes are a different story.
+
+91
+00:05:48,781 --> 00:05:52,200
+In the UK, every plug has its own fuse inside.
+
+92
+00:05:52,400 --> 00:05:55,896
+Red means 3 amps, for lamps and chargers.
+
+93
+00:05:55,896 --> 00:05:59,733
+Brown means 13 amps, for kettles and heaters.
+
+94
+00:05:59,967 --> 00:06:04,989
+That's because British sockets often sit on ring circuits rated at 32 amps.
+
+95
+00:06:04,989 --> 00:06:07,333
+Far too much for a thin lamp cable.
+
+96
+00:06:07,533 --> 00:06:13,800
+In Germany and much of Europe, older homes use screw-in fuses with a colored dot.
+
+97
+00:06:13,800 --> 00:06:17,900
+Green is 6 amps, red 10, gray 16, blue 20, yellow 25.
+
+98
+00:06:18,133 --> 00:06:22,733
+When the fuse blows, the colored dot pops out, so you can see which one went.
+
+99
+00:06:22,967 --> 00:06:26,843
+And a gauge ring underneath stops you from screwing in a bigger fuse than the
+
+100
+00:06:26,843 --> 00:06:27,900
+circuit was made for.
+
+101
+00:06:28,133 --> 00:06:33,348
+In older American homes, people sometimes put a penny behind a blown fuse.
+
+102
+00:06:33,348 --> 00:06:36,167
+It works, until the wiring catches fire.
+
+103
+00:06:36,367 --> 00:06:39,302
+Older Russian apartments have their own version:
+
+104
+00:06:39,302 --> 00:06:43,767
+bypassing the screw-in fuse with a piece of wire. It's just as dangerous.
+
+105
+00:06:43,967 --> 00:06:47,474
+Brazil still has screw-in fuses in many older buildings,
+
+106
+00:06:47,474 --> 00:06:49,979
+and India has rewirable porcelain fuses.
+
+107
+00:06:49,979 --> 00:06:53,800
+But new homes almost everywhere use circuit breakers instead.
+
+108
+00:06:54,567 --> 00:06:56,467
+So here's the catch.
+
+109
+00:06:56,667 --> 00:07:00,800
+The color only tells you the amps if you know what kind of fuse you're looking at.
+
+110
+00:07:01,033 --> 00:07:04,492
+Glass fuses and ceramic fuses don't use colors at all,
+
+111
+00:07:04,492 --> 00:07:06,733
+and maxi fuses have their own code.
+
+112
+00:07:06,967 --> 00:07:10,833
+So the most reliable thing is always the number printed on the fuse.
+
+113
+00:07:11,067 --> 00:07:15,824
+And never replace a fuse with a bigger one, a piece of foil, a coin,
+
+114
+00:07:15,824 --> 00:07:17,433
+or a bit of wire. Ever.
+
+115
+00:07:17,633 --> 00:07:22,167
+Same number, same color, and if it keeps blowing, find out why.
+
+116
+00:07:23,267 --> 00:07:28,367
+That's every fuse color. Now, here's what's coming up in the next episode.
+
+117
+00:07:28,600 --> 00:07:32,970
+Next time, we're going to the beach, to look at the warning flags flying over the
+
+118
+00:07:32,970 --> 00:07:33,833
+lifeguard tower.
+
+119
+00:07:34,033 --> 00:07:39,897
+Green, yellow, red, purple. And one flag that closes the water completely.
+
+120
+00:07:39,897 --> 00:07:42,433
+And it's not the single red one.
+
+121
+00:07:42,667 --> 00:07:46,967
+Do you know which flag it is? Find out in the next episode.
+
+122
+00:07:47,733 --> 00:07:52,269
+That's a wrap on fuses. Thank you so much for watching, and remember:
+
+123
+00:07:52,269 --> 00:07:54,833
+never trade a small fuse for a big one.

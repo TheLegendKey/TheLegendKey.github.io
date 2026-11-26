@@ -1,0 +1,431 @@
+1
+00:00:00,367 --> 00:00:04,762
+Zero to seven. When something goes wrong at a nuclear facility,
+
+2
+00:00:04,762 --> 00:00:07,133
+experts rate it on a single scale.
+
+3
+00:00:07,333 --> 00:00:11,731
+It's called INES, the International Nuclear and Radiological Event Scale,
+
+4
+00:00:11,731 --> 00:00:15,467
+created around 1990 by the International Atomic Energy Agency.
+
+5
+00:00:15,700 --> 00:00:21,167
+Levels 1 to 3 are called incidents. Levels 4 to 7 are accidents.
+
+6
+00:00:21,400 --> 00:00:23,868
+And it works a bit like the earthquake scale:
+
+7
+00:00:23,868 --> 00:00:27,433
+each step up is roughly ten times more severe than the one below.
+
+8
+00:00:27,667 --> 00:00:31,454
+Experts look at three things: harm to people and the environment,
+
+9
+00:00:31,454 --> 00:00:35,067
+damage inside the facility, and how many safety layers failed.
+
+10
+00:00:35,300 --> 00:00:37,567
+So let's go through every level.
+
+11
+00:00:38,333 --> 00:00:41,533
+Level 0. Deviation.
+
+12
+00:00:41,767 --> 00:00:44,844
+Level 0 means something didn't go exactly to plan,
+
+13
+00:00:44,844 --> 00:00:47,367
+but it had no safety significance at all.
+
+14
+00:00:47,600 --> 00:00:51,763
+It's often called below scale. Think of a minor equipment fault,
+
+15
+00:00:51,763 --> 00:00:54,300
+caught and fixed by routine procedures.
+
+16
+00:00:54,500 --> 00:00:57,276
+These are by far the most common events.
+
+17
+00:00:57,276 --> 00:01:01,300
+Most of what gets reported never goes beyond level 0 or 1.
+
+18
+00:01:02,067 --> 00:01:04,967
+Level 1. Anomaly.
+
+19
+00:01:05,167 --> 00:01:09,066
+Level 1 means the facility went outside its normal operating limits,
+
+20
+00:01:09,066 --> 00:01:11,933
+but the safety systems still had plenty of margin.
+
+21
+00:01:12,133 --> 00:01:15,831
+It also covers things like a lost or stolen low-level radioactive source,
+
+22
+00:01:15,831 --> 00:01:19,833
+or a member of the public getting slightly more radiation than the legal limit.
+
+23
+00:01:20,067 --> 00:01:25,295
+For comparison, the average person gets about 2 to 3 millisieverts of radiation
+
+24
+00:01:25,295 --> 00:01:29,200
+every year, just from nature: rocks, soil, food, and space.
+
+25
+00:01:29,433 --> 00:01:33,881
+A level 1 doesn't mean danger. It means: something to investigate,
+
+26
+00:01:33,881 --> 00:01:35,700
+so it doesn't happen again.
+
+27
+00:01:36,433 --> 00:01:39,433
+Level 2. Incident.
+
+28
+00:01:39,667 --> 00:01:42,737
+Level 2 means significant failures in safety provisions,
+
+29
+00:01:42,737 --> 00:01:46,300
+or a worker receiving more radiation than the annual legal limit.
+
+30
+00:01:46,500 --> 00:01:52,285
+In 2006, at Sweden's Forsmark plant, an electrical fault meant only two of four
+
+31
+00:01:52,285 --> 00:01:55,800
+backup generators started. It was rated level 2.
+
+32
+00:01:56,033 --> 00:02:01,228
+Nothing escaped. But it showed how a single fault could knock out several safety
+
+33
+00:02:01,228 --> 00:02:02,267
+systems at once.
+
+34
+00:02:03,033 --> 00:02:06,567
+Level 3. Serious incident.
+
+35
+00:02:06,800 --> 00:02:10,265
+Level 3 is a near miss: very little safety margin left,
+
+36
+00:02:10,265 --> 00:02:14,800
+or severe contamination inside the facility, but almost nothing outside.
+
+37
+00:02:15,000 --> 00:02:20,709
+In 2005, at Britain's Sellafield site, a broken pipe leaked radioactive liquid into
+
+38
+00:02:20,709 --> 00:02:24,767
+a sealed chamber for months before anyone noticed. Level 3.
+
+39
+00:02:24,967 --> 00:02:31,065
+And in 2003, at Paks in Hungary, fuel rods were damaged during cleaning.
+
+40
+00:02:31,065 --> 00:02:32,167
+Also level 3.
+
+41
+00:02:32,933 --> 00:02:37,033
+Level 4. Accident with local consequences.
+
+42
+00:02:37,233 --> 00:02:39,785
+This is where incidents become accidents.
+
+43
+00:02:39,785 --> 00:02:42,959
+Level 4 can mean at least one death from radiation,
+
+44
+00:02:42,959 --> 00:02:45,200
+or a small release outside the site.
+
+45
+00:02:45,400 --> 00:02:51,124
+In 1999, at a fuel plant in Tokaimura, Japan, workers mixed uranium in a bucket,
+
+46
+00:02:51,124 --> 00:02:56,133
+by hand, and set off an uncontrolled chain reaction. Two of them died.
+
+47
+00:02:56,367 --> 00:03:01,130
+And in 2010, in Mayapuri, a scrap market in New Delhi, India,
+
+48
+00:03:01,130 --> 00:03:07,142
+workers cut up an old machine containing radioactive cobalt-60. One man died.
+
+49
+00:03:07,142 --> 00:03:07,767
+Level 4.
+
+50
+00:03:08,500 --> 00:03:12,867
+Level 5. Accident with wider consequences.
+
+51
+00:03:13,067 --> 00:03:17,648
+Level 5 means a limited release, enough that some protective measures,
+
+52
+00:03:17,648 --> 00:03:21,967
+like evacuations, may be needed. Or several deaths from radiation.
+
+53
+00:03:22,200 --> 00:03:27,424
+In 1979, at Three Mile Island in Pennsylvania, part of a reactor core melted.
+
+54
+00:03:27,424 --> 00:03:31,767
+It's the most serious accident in US commercial nuclear history.
+
+55
+00:03:32,000 --> 00:03:36,115
+In 1957, a fire inside a reactor at Windscale, in England,
+
+56
+00:03:36,115 --> 00:03:39,733
+spread radioactive material across the countryside.
+
+57
+00:03:39,933 --> 00:03:45,581
+And in 1987, in Goiânia, Brazil, scavengers opened an abandoned radiotherapy
+
+58
+00:03:45,581 --> 00:03:51,600
+machine. The glowing blue powder inside was radioactive cesium. Four people died.
+
+59
+00:03:52,367 --> 00:03:55,933
+Level 6. Serious accident.
+
+60
+00:03:56,167 --> 00:03:59,854
+Level 6 means a significant release of radioactive material,
+
+61
+00:03:59,854 --> 00:04:02,067
+requiring major protective measures.
+
+62
+00:04:02,300 --> 00:04:08,424
+Only one event in history has been rated level 6: the Kyshtym disaster, in 1957,
+
+63
+00:04:08,424 --> 00:04:11,333
+at the Mayak site in the Soviet Union.
+
+64
+00:04:11,533 --> 00:04:16,340
+A tank of radioactive waste exploded. Thousands of people were evacuated,
+
+65
+00:04:16,340 --> 00:04:19,500
+and the Soviet Union kept it secret for decades.
+
+66
+00:04:20,267 --> 00:04:24,600
+And finally, level 7. Major accident.
+
+67
+00:04:24,833 --> 00:04:29,682
+Level 7 means a major release, with widespread health and environmental effects.
+
+68
+00:04:29,682 --> 00:04:34,167
+And the answer from last episode: only two accidents have ever reached it.
+
+69
+00:04:34,367 --> 00:04:39,195
+The first was Chernobyl, in Ukraine, then part of the Soviet Union,
+
+70
+00:04:39,195 --> 00:04:44,600
+on the 26th of April, 1986. Reactor number 4 exploded during a safety test.
+
+71
+00:04:44,833 --> 00:04:47,244
+Radioactive material spread across Europe,
+
+72
+00:04:47,244 --> 00:04:51,433
+and the area around the plant is still a restricted exclusion zone today.
+
+73
+00:04:51,633 --> 00:04:55,765
+The nearby city of Pripyat, home to around 49,000 people,
+
+74
+00:04:55,765 --> 00:04:59,533
+was evacuated the next day. It's still a ghost town.
+
+75
+00:04:59,767 --> 00:05:03,313
+In 2016, a giant steel arch, the New Safe Confinement,
+
+76
+00:05:03,313 --> 00:05:06,400
+was slid over the ruined reactor to seal it in.
+
+77
+00:05:06,600 --> 00:05:10,518
+The second was Fukushima Daiichi, in Japan, in March 2011.
+
+78
+00:05:10,518 --> 00:05:14,706
+A huge earthquake and tsunami knocked out the cooling systems,
+
+79
+00:05:14,706 --> 00:05:16,800
+and three reactor cores melted.
+
+80
+00:05:17,033 --> 00:05:20,428
+More than 150,000 people were evacuated.
+
+81
+00:05:20,428 --> 00:05:25,266
+And at first, Fukushima was rated lower, level 4, then 5.
+
+82
+00:05:25,266 --> 00:05:28,067
+It was raised to 7 a month later.
+
+83
+00:05:28,800 --> 00:05:32,300
+Nuclear power is spread unevenly across the world.
+
+84
+00:05:32,500 --> 00:05:35,068
+The United States has the most reactors.
+
+85
+00:05:35,068 --> 00:05:38,600
+France gets most of its electricity from nuclear power.
+
+86
+00:05:38,600 --> 00:05:42,067
+And China is building new reactors faster than anyone.
+
+87
+00:05:42,300 --> 00:05:47,417
+Africa has only one commercial nuclear power station: Koeberg, near Cape Town,
+
+88
+00:05:47,417 --> 00:05:48,467
+in South Africa.
+
+89
+00:05:48,667 --> 00:05:53,061
+In South America, Brazil and Argentina both run nuclear plants.
+
+90
+00:05:53,061 --> 00:05:56,200
+And India operates more than twenty reactors.
+
+91
+00:05:56,433 --> 00:06:01,280
+And INES isn't only for power plants. It also covers hospitals, factories,
+
+92
+00:06:01,280 --> 00:06:05,800
+and radioactive sources lost in transport, like Goiânia and Mayapuri.
+
+93
+00:06:06,533 --> 00:06:08,433
+So here's the catch.
+
+94
+00:06:08,667 --> 00:06:12,095
+INES is a communication tool, not a precise measurement.
+
+95
+00:06:12,095 --> 00:06:15,400
+Two accidents at the same level can be very different.
+
+96
+00:06:15,633 --> 00:06:19,590
+Early estimates put Fukushima's release at roughly a tenth of Chernobyl's,
+
+97
+00:06:19,590 --> 00:06:23,600
+yet both sit at the very top of the scale, because 7 is as high as it goes.
+
+98
+00:06:23,833 --> 00:06:27,182
+Ratings can also change as more information comes in,
+
+99
+00:06:27,182 --> 00:06:29,267
+just like Fukushima went up to 7.
+
+100
+00:06:29,467 --> 00:06:34,967
+And nuclear weapons aren't on the scale at all. INES is only for civilian events.
+
+101
+00:06:36,067 --> 00:06:41,133
+That's every INES level. Now, here's what's coming up in the next episode.
+
+102
+00:06:41,367 --> 00:06:46,433
+Next time, we're looking at the colored diamond signs on trucks, trains and tankers.
+
+103
+00:06:46,667 --> 00:06:52,470
+Orange, red, green, yellow, white. Every hazmat placard tells firefighters exactly
+
+104
+00:06:52,470 --> 00:06:55,867
+what's inside, before they get anywhere near it.
+
+105
+00:06:56,100 --> 00:07:00,890
+And every one has a number at the bottom. Do you know what it means?
+
+106
+00:07:00,890 --> 00:07:02,933
+Find out in the next episode.
+
+107
+00:07:03,667 --> 00:07:07,073
+That's a wrap on the INES scale. Thanks for watching,
+
+108
+00:07:07,073 --> 00:07:09,900
+and let's hope we never see another level 7.

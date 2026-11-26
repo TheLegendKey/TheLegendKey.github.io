@@ -1,0 +1,447 @@
+1
+00:00:00,367 --> 00:00:06,596
+Red, green, yellow, black. Out at sea, there are no road signs.
+
+2
+00:00:06,596 --> 00:00:09,167
+Instead, ships read buoys.
+
+3
+00:00:09,400 --> 00:00:13,233
+Every color, shape and light tells a captain where the safe water is,
+
+4
+00:00:13,233 --> 00:00:14,567
+and where the rocks are.
+
+5
+00:00:14,767 --> 00:00:18,655
+Not long ago, there were around 30 different buoy systems in the world,
+
+6
+00:00:18,655 --> 00:00:20,900
+and some of them contradicted each other.
+
+7
+00:00:21,133 --> 00:00:25,827
+So in 1980, the world's lighthouse authorities, known as IALA,
+
+8
+00:00:25,827 --> 00:00:30,067
+agreed on one system for the whole planet. Well, almost.
+
+9
+00:00:30,300 --> 00:00:32,567
+So let's go through every buoy.
+
+10
+00:00:33,333 --> 00:00:37,967
+Red. The left side of the channel. Usually.
+
+11
+00:00:38,200 --> 00:00:40,891
+In Europe, Africa, most of Asia and Australia,
+
+12
+00:00:40,891 --> 00:00:45,628
+a red buoy marks the left side of the channel when you're coming in from the sea.
+
+13
+00:00:45,628 --> 00:00:47,500
+Sailors call the left side port.
+
+14
+00:00:47,700 --> 00:00:51,133
+Red buoys there are shaped like a can, with a flat top.
+
+15
+00:00:51,367 --> 00:00:55,768
+Sailors remember it with a little joke: is there any red port left?
+
+16
+00:00:55,768 --> 00:00:58,067
+Port wine is red, and port is left.
+
+17
+00:00:58,267 --> 00:01:00,670
+And the word starboard comes from steer board:
+
+18
+00:01:00,670 --> 00:01:03,700
+old ships were steered with an oar on the right-hand side.
+
+19
+00:01:03,933 --> 00:01:08,970
+But in the Americas, Japan, South Korea and the Philippines, it's the opposite.
+
+20
+00:01:08,970 --> 00:01:11,967
+Red goes on the right when you return from sea.
+
+21
+00:01:12,167 --> 00:01:18,500
+That's the answer from last episode. Americans learn it as: red, right, returning.
+
+22
+00:01:18,700 --> 00:01:23,233
+These are the two regions of the world: Region A, and Region B.
+
+23
+00:01:23,967 --> 00:01:26,967
+Green. The other side.
+
+24
+00:01:27,167 --> 00:01:30,111
+Green marks the opposite side of the channel.
+
+25
+00:01:30,111 --> 00:01:34,233
+In Region A, that's the right side coming in, called starboard.
+
+26
+00:01:34,433 --> 00:01:36,943
+Green buoys there are shaped like a cone.
+
+27
+00:01:36,943 --> 00:01:41,900
+So even in silhouette, or for a color-blind sailor, the shape tells you the side.
+
+28
+00:01:42,133 --> 00:01:44,904
+And the shape follows the side, not the color.
+
+29
+00:01:44,904 --> 00:01:48,157
+In Region B, the red buoys on the right are the cones,
+
+30
+00:01:48,157 --> 00:01:50,567
+and the green ones on the left are cans.
+
+31
+00:01:50,800 --> 00:01:54,703
+In the US, green buoys carry odd numbers and red ones even numbers,
+
+32
+00:01:54,703 --> 00:01:57,033
+counting up as you come in from the sea.
+
+33
+00:01:57,267 --> 00:02:00,610
+Where a channel splits in two, a red buoy with a green band,
+
+34
+00:02:00,610 --> 00:02:04,567
+or a green one with a red band, shows which branch is the main channel.
+
+35
+00:02:04,767 --> 00:02:08,967
+At night, green buoys flash green, and red buoys flash red.
+
+36
+00:02:09,167 --> 00:02:13,233
+And most lighted buoys today run on solar panels and LED lamps.
+
+37
+00:02:13,967 --> 00:02:19,700
+Cardinal marks: north and south. Yellow and black, with two cones on top.
+
+38
+00:02:19,933 --> 00:02:24,321
+Cardinal marks don't show a channel. They show where the danger is,
+
+39
+00:02:24,321 --> 00:02:25,500
+using the compass.
+
+40
+00:02:25,733 --> 00:02:31,073
+And unlike red and green, cardinal marks are exactly the same in Region A and Region
+
+41
+00:02:31,073 --> 00:02:31,200
+B.
+
+42
+00:02:31,400 --> 00:02:34,529
+A north cardinal mark sits to the north of the danger,
+
+43
+00:02:34,529 --> 00:02:36,267
+so you pass on its north side.
+
+44
+00:02:36,467 --> 00:02:39,267
+Its two cones both point up, for north.
+
+45
+00:02:39,267 --> 00:02:43,000
+And its black band is on top, where the cones point.
+
+46
+00:02:43,233 --> 00:02:48,321
+A south cardinal is the opposite: cones pointing down, and black at the bottom.
+
+47
+00:02:48,321 --> 00:02:49,867
+Pass to the south of it.
+
+48
+00:02:50,600 --> 00:02:53,300
+Cardinal marks: east and west.
+
+49
+00:02:53,533 --> 00:02:57,790
+An east cardinal has its cones pointing away from each other, like an egg.
+
+50
+00:02:57,790 --> 00:03:00,667
+Black at the top and bottom, yellow in the middle.
+
+51
+00:03:00,867 --> 00:03:04,519
+A west cardinal has the points touching, like a wineglass.
+
+52
+00:03:04,519 --> 00:03:07,667
+Yellow at the top and bottom, black in the middle.
+
+53
+00:03:07,900 --> 00:03:11,933
+Pass to the east of an east mark, and to the west of a west mark.
+
+54
+00:03:12,133 --> 00:03:15,704
+The black bands always sit where the cones point.
+
+55
+00:03:15,704 --> 00:03:18,400
+Up, down, outwards, or to the middle.
+
+56
+00:03:18,633 --> 00:03:23,429
+And at night, their white lights flash like a clock face: three flashes for east,
+
+57
+00:03:23,429 --> 00:03:26,567
+six for south, nine for west, and non-stop for north.
+
+58
+00:03:27,300 --> 00:03:33,133
+Isolated danger. Black, with a red band, and two black balls on top.
+
+59
+00:03:33,367 --> 00:03:37,160
+It sits right on top of a small danger, like a rock or a wreck,
+
+60
+00:03:37,160 --> 00:03:38,967
+with safe water all around it.
+
+61
+00:03:39,200 --> 00:03:43,700
+So you can pass on any side. Just don't get too close.
+
+62
+00:03:43,933 --> 00:03:46,800
+Its white light flashes in groups of two.
+
+63
+00:03:47,567 --> 00:03:52,867
+Safe water. Red and white vertical stripes, with a red ball on top.
+
+64
+00:03:53,067 --> 00:03:56,620
+This one is good news. It marks safe water all around,
+
+65
+00:03:56,620 --> 00:04:00,633
+often at the start of a channel, or the approach to a harbor.
+
+66
+00:04:00,867 --> 00:04:03,464
+It's the only buoy with red and white stripes,
+
+67
+00:04:03,464 --> 00:04:05,667
+so it can't be confused with a warning.
+
+68
+00:04:05,900 --> 00:04:09,440
+At night, its white light has a long, calm rhythm.
+
+69
+00:04:09,440 --> 00:04:13,333
+Some even flash Morse code for the letter A: dot, dash.
+
+70
+00:04:13,567 --> 00:04:18,076
+And in fog, some buoys make sound instead: bells, gongs and whistles,
+
+71
+00:04:18,076 --> 00:04:20,167
+rung by the motion of the waves.
+
+72
+00:04:20,900 --> 00:04:25,100
+Special marks. Yellow, with an X on top.
+
+73
+00:04:25,333 --> 00:04:31,370
+They aren't about navigation. They mark special areas, like swimming zones, cables,
+
+74
+00:04:31,370 --> 00:04:34,133
+pipelines, or military exercise areas.
+
+75
+00:04:34,367 --> 00:04:39,200
+Many scientific buoys, measuring waves and weather, are yellow too.
+
+76
+00:04:39,433 --> 00:04:42,989
+In the US, a white buoy with a blue band is a mooring buoy,
+
+77
+00:04:42,989 --> 00:04:45,400
+the one place you are allowed to tie up.
+
+78
+00:04:45,633 --> 00:04:49,663
+And on American lakes and rivers, white buoys with orange shapes give rules:
+
+79
+00:04:49,663 --> 00:04:53,693
+a diamond with a cross means keep out, and a circle shows a controlled area,
+
+80
+00:04:53,693 --> 00:04:54,700
+like a speed limit.
+
+81
+00:04:54,933 --> 00:04:57,567
+And if they have a light, it's yellow.
+
+82
+00:04:58,333 --> 00:05:02,567
+And finally, the newest buoy of all: the emergency wreck marker.
+
+83
+00:05:02,767 --> 00:05:06,733
+Blue and yellow vertical stripes, with a yellow cross on top.
+
+84
+00:05:06,967 --> 00:05:11,938
+It was introduced in 2006, after a car carrier called the Tricolor sank in the Dover
+
+85
+00:05:11,938 --> 00:05:16,200
+Strait in 2002, and other ships hit the wreck in the days that followed.
+
+86
+00:05:16,400 --> 00:05:21,267
+At night, it flashes blue and yellow, a combination no other buoy uses.
+
+87
+00:05:21,467 --> 00:05:23,981
+And today, some buoys don't even exist.
+
+88
+00:05:23,981 --> 00:05:27,785
+Virtual buoys appear only on ships' screens, sent by radio,
+
+89
+00:05:27,785 --> 00:05:31,267
+to mark a new danger before a real buoy can get there.
+
+90
+00:05:32,033 --> 00:05:37,481
+Region A covers Europe, Africa, most of Asia, Australia and New Zealand.
+
+91
+00:05:37,481 --> 00:05:39,600
+Russia and India use it too.
+
+92
+00:05:39,833 --> 00:05:43,383
+Region B covers North and South America, plus Japan,
+
+93
+00:05:43,383 --> 00:05:45,567
+South Korea and the Philippines.
+
+94
+00:05:45,767 --> 00:05:50,072
+So a yacht sailing from Brazil to South Africa switches from one rule to the other
+
+95
+00:05:50,072 --> 00:05:51,700
+on the way across the Atlantic.
+
+96
+00:05:51,900 --> 00:05:55,900
+On rivers like the Mississippi, "returning" means heading upstream.
+
+97
+00:05:56,133 --> 00:06:00,949
+And along open coasts, each country decides which way counts as "returning".
+
+98
+00:06:00,949 --> 00:06:03,800
+It usually runs clockwise around a continent.
+
+99
+00:06:04,533 --> 00:06:06,433
+So here's the catch.
+
+100
+00:06:06,667 --> 00:06:11,994
+A buoy is a guide, not a guarantee. Storms can drag buoys out of position,
+
+101
+00:06:11,994 --> 00:06:13,433
+and lights can fail.
+
+102
+00:06:13,633 --> 00:06:18,267
+That's why sailors always check the chart, and never rely on buoys alone.
+
+103
+00:06:18,467 --> 00:06:24,067
+And never tie your boat to a navigation buoy. In the US, it's against the law.
+
+104
+00:06:24,267 --> 00:06:28,602
+Before you sail abroad, find out whether you're in Region A or Region B.
+
+105
+00:06:28,602 --> 00:06:32,033
+It's the difference between a safe channel and the rocks.
+
+106
+00:06:33,133 --> 00:06:37,967
+That's every buoy. Now, here's what's coming up in the next episode.
+
+107
+00:06:38,167 --> 00:06:42,867
+Next time, we're looking at fire extinguishers, and the letters printed on them.
+
+108
+00:06:43,100 --> 00:06:47,826
+A, B, C, D, K. Each letter is a different kind of fire.
+
+109
+00:06:47,826 --> 00:06:52,467
+And the wrong extinguisher can make a fire much worse.
+
+110
+00:06:52,667 --> 00:06:56,793
+So which one should never go anywhere near a kitchen grease fire?
+
+111
+00:06:56,793 --> 00:06:58,633
+Find out in the next episode.
+
+112
+00:06:59,400 --> 00:07:04,967
+That's a wrap on buoys. Thanks for sailing along with us, and fair winds out there.

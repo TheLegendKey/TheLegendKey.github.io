@@ -1,0 +1,455 @@
+1
+00:00:00,367 --> 00:00:06,227
+Red, orange, yellow, green, blue. You've seen these spray-painted lines on sidewalks
+
+2
+00:00:06,227 --> 00:00:09,367
+and streets, along with little colored flags.
+
+3
+00:00:09,567 --> 00:00:14,367
+They're not graffiti. They're a map of what's buried right under your feet.
+
+4
+00:00:14,600 --> 00:00:19,133
+Power cables, gas pipes, water mains, sewers and fiber-optic lines,
+
+5
+00:00:19,133 --> 00:00:21,433
+all hidden just below the surface.
+
+6
+00:00:21,667 --> 00:00:26,033
+In the US and Canada, the colors follow the American Public Works Association's
+
+7
+00:00:26,033 --> 00:00:30,400
+uniform color code, so a red line means the same thing in Texas and in Toronto.
+
+8
+00:00:30,633 --> 00:00:36,743
+And they matter. In the US, buried utility lines are hit by diggers roughly 200,000
+
+9
+00:00:36,743 --> 00:00:37,700
+times a year.
+
+10
+00:00:37,933 --> 00:00:40,200
+So let's go through every color.
+
+11
+00:00:40,967 --> 00:00:43,967
+Red. Electric power.
+
+12
+00:00:44,167 --> 00:00:49,700
+Red marks electric power lines, cables, conduit, and street lighting cables.
+
+13
+00:00:49,933 --> 00:00:54,478
+It's the most dangerous line to hit. A shovel or an excavator bucket can carry
+
+14
+00:00:54,478 --> 00:00:57,333
+thousands of volts back to the person holding it.
+
+15
+00:00:57,567 --> 00:01:01,167
+Next to the line, you'll often see the letter E, for electric,
+
+16
+00:01:01,167 --> 00:01:03,200
+and sometimes the owner's initials.
+
+17
+00:01:03,400 --> 00:01:06,813
+And never assume how deep a line is. Depths vary,
+
+18
+00:01:06,813 --> 00:01:09,600
+and the ground can shift over the years.
+
+19
+00:01:10,333 --> 00:01:13,600
+Orange. Communications.
+
+20
+00:01:13,833 --> 00:01:19,504
+Orange marks communication lines: telephone, cable TV, internet, fiber optics,
+
+21
+00:01:19,504 --> 00:01:21,467
+and alarm or signal cables.
+
+22
+00:01:21,667 --> 00:01:26,096
+It won't electrocute you, but cut one fiber cable and you can knock out internet and
+
+23
+00:01:26,096 --> 00:01:28,100
+phone service for thousands of people.
+
+24
+00:01:28,333 --> 00:01:32,942
+In 2011, a 75-year-old woman in Georgia, digging for scrap copper with a shovel,
+
+25
+00:01:32,942 --> 00:01:37,667
+cut a fiber cable and left most of neighboring Armenia without internet for hours.
+
+26
+00:01:37,867 --> 00:01:44,633
+You might see letters like C, T, CATV for cable TV, or FO, for fiber optic.
+
+27
+00:01:44,867 --> 00:01:49,269
+And these cables matter: almost all the world's internet traffic travels through
+
+28
+00:01:49,269 --> 00:01:51,800
+fiber-optic cables, on land and under the sea.
+
+29
+00:01:52,567 --> 00:01:55,533
+Yellow. Gas and oil.
+
+30
+00:01:55,733 --> 00:02:01,900
+Yellow marks natural gas, oil, steam, petroleum, and other gas or flammable lines.
+
+31
+00:02:02,100 --> 00:02:05,764
+Hitting a gas line can cause a leak, a fire, or an explosion,
+
+32
+00:02:05,764 --> 00:02:08,467
+sometimes long after the digging has stopped.
+
+33
+00:02:08,700 --> 00:02:13,120
+Many gas pipes today are plastic, so metal detectors can't find them.
+
+34
+00:02:13,120 --> 00:02:16,322
+Instead, a copper tracer wire is buried alongside,
+
+35
+00:02:16,322 --> 00:02:18,500
+so locators can follow its signal.
+
+36
+00:02:18,700 --> 00:02:22,456
+If you ever smell gas near digging, leave the area right away,
+
+37
+00:02:22,456 --> 00:02:27,000
+don't start a car or use a phone nearby, and call 911 from a safe distance.
+
+38
+00:02:27,767 --> 00:02:31,000
+Green. Sewers and drains.
+
+39
+00:02:31,233 --> 00:02:33,788
+Green marks sewer lines and storm drains,
+
+40
+00:02:33,788 --> 00:02:36,967
+the pipes that carry wastewater and rainwater away.
+
+41
+00:02:37,200 --> 00:02:40,391
+They're usually the biggest pipes, and often the deepest,
+
+42
+00:02:40,391 --> 00:02:42,967
+because they rely on gravity to flow downhill.
+
+43
+00:02:43,167 --> 00:02:47,383
+They can also be the hardest to find, because many are clay or concrete,
+
+44
+00:02:47,383 --> 00:02:51,833
+with no metal to trace. Crews sometimes send a camera down the pipe instead.
+
+45
+00:02:52,067 --> 00:02:56,300
+The letter S means sewer. SD means storm drain.
+
+46
+00:02:57,033 --> 00:03:00,067
+Blue. Drinking water.
+
+47
+00:03:00,267 --> 00:03:04,933
+Blue marks potable water: the clean drinking water that comes out of your tap.
+
+48
+00:03:05,167 --> 00:03:07,825
+Break a water main, and you can flood a street,
+
+49
+00:03:07,825 --> 00:03:10,200
+and cut off water to a whole neighborhood.
+
+50
+00:03:10,400 --> 00:03:14,600
+In the US, a water main breaks somewhere roughly every two minutes.
+
+51
+00:03:14,833 --> 00:03:19,931
+And it's not just inconvenient. A break can let dirt and bacteria into the drinking
+
+52
+00:03:19,931 --> 00:03:23,800
+water, so cities sometimes issue boil-water notices afterwards.
+
+53
+00:03:24,567 --> 00:03:27,633
+Purple. Reclaimed water.
+
+54
+00:03:27,867 --> 00:03:32,410
+Purple marks reclaimed water: treated wastewater that's clean enough for watering
+
+55
+00:03:32,410 --> 00:03:34,933
+parks and golf courses, but not for drinking.
+
+56
+00:03:35,167 --> 00:03:38,867
+Purple also covers irrigation lines and slurry pipes.
+
+57
+00:03:39,067 --> 00:03:42,745
+Reclaimed water saves drinking water in dry places.
+
+58
+00:03:42,745 --> 00:03:47,867
+Israel, for example, reuses most of its wastewater, mainly for farming.
+
+59
+00:03:48,067 --> 00:03:52,599
+In many countries, reclaimed water pipes and taps are purple too.
+
+60
+00:03:52,599 --> 00:03:54,133
+Never drink from them.
+
+61
+00:03:54,867 --> 00:03:57,933
+Pink. Survey marks.
+
+62
+00:03:58,167 --> 00:04:03,236
+And here's the answer from last episode: pink doesn't mark anything buried at all.
+
+63
+00:04:03,236 --> 00:04:05,400
+It's for temporary survey markings.
+
+64
+00:04:05,633 --> 00:04:10,387
+Surveyors use pink to mark property lines, measurement points and planned features,
+
+65
+00:04:10,387 --> 00:04:11,933
+before construction starts.
+
+66
+00:04:12,167 --> 00:04:16,722
+Pink can also mark an unknown or unidentified line: something is down there,
+
+67
+00:04:16,722 --> 00:04:18,100
+but nobody's sure what.
+
+68
+00:04:18,833 --> 00:04:22,667
+And finally, white. The planned dig.
+
+69
+00:04:22,867 --> 00:04:27,332
+White is the only color painted by the digger, not the utility company.
+
+70
+00:04:27,332 --> 00:04:29,533
+It outlines where they plan to dig.
+
+71
+00:04:29,733 --> 00:04:34,333
+Then the locators come, and paint every buried line that crosses that white area.
+
+72
+00:04:34,567 --> 00:04:39,202
+And it all starts with one phone call. In the US, it's 811,
+
+73
+00:04:39,202 --> 00:04:43,367
+the national "call before you dig" number. It's free.
+
+74
+00:04:43,567 --> 00:04:47,900
+The 811 number has worked nationwide since 2007.
+
+75
+00:04:47,900 --> 00:04:52,233
+And August 11th, 8/11, is even National 811 Day.
+
+76
+00:04:52,467 --> 00:04:55,805
+Within a few working days, crews mark the lines.
+
+77
+00:04:55,805 --> 00:04:59,700
+In Canada, the same idea is called Click Before You Dig.
+
+78
+00:05:00,433 --> 00:05:03,938
+The marks are only as accurate as the locating equipment,
+
+79
+00:05:03,938 --> 00:05:08,919
+so most US states set a tolerance zone, often about 18 inches, or 45 centimeters,
+
+80
+00:05:08,919 --> 00:05:10,333
+on each side of a mark.
+
+81
+00:05:10,567 --> 00:05:15,600
+Inside that zone, you dig by hand, carefully, until you can see the line.
+
+82
+00:05:15,833 --> 00:05:20,678
+To find the lines, locators send an electrical signal down metal pipes and cables,
+
+83
+00:05:20,678 --> 00:05:23,455
+then trace it from the surface with a receiver.
+
+84
+00:05:23,455 --> 00:05:25,700
+Some use ground-penetrating radar too.
+
+85
+00:05:25,900 --> 00:05:30,372
+Little flags, often with the utility's name, are used on grass and dirt,
+
+86
+00:05:30,372 --> 00:05:31,800
+where paint won't last.
+
+87
+00:05:32,033 --> 00:05:36,287
+And on asphalt, crews sometimes nail down little colored nylon whiskers,
+
+88
+00:05:36,287 --> 00:05:38,000
+which last longer than paint.
+
+89
+00:05:38,233 --> 00:05:41,052
+Outside North America, the details change.
+
+90
+00:05:41,052 --> 00:05:45,951
+In Britain, buried ducts themselves are color-coded: red for electricity,
+
+91
+00:05:45,951 --> 00:05:48,300
+yellow for gas, and blue for water.
+
+92
+00:05:48,500 --> 00:05:52,072
+Australia has its own free service, Before You Dig Australia,
+
+93
+00:05:52,072 --> 00:05:55,000
+that tells you who owns the lines under your site.
+
+94
+00:05:55,200 --> 00:05:59,474
+And from Lagos to Mumbai to São Paulo, fast-growing cities are packing more and more
+
+95
+00:05:59,474 --> 00:06:01,509
+cables and pipes under the same streets,
+
+96
+00:06:01,509 --> 00:06:03,900
+which makes good maps more important than ever.
+
+97
+00:06:04,633 --> 00:06:06,533
+So here's the catch.
+
+98
+00:06:06,767 --> 00:06:09,252
+The marks only show what's been recorded.
+
+99
+00:06:09,252 --> 00:06:14,345
+Old pipes, private lines, and that cable your neighbor buried themselves won't be on
+
+100
+00:06:14,345 --> 00:06:15,133
+anyone's map.
+
+101
+00:06:15,367 --> 00:06:19,123
+Utility companies usually mark only their lines up to the meter.
+
+102
+00:06:19,123 --> 00:06:23,700
+Anything after that, like a cable to your garden shed, is your responsibility.
+
+103
+00:06:23,900 --> 00:06:26,853
+And digging without calling first can cost you.
+
+104
+00:06:26,853 --> 00:06:31,000
+In many states, you can be fined, and made to pay for the repairs.
+
+105
+00:06:31,200 --> 00:06:36,657
+So call before you dig, respect the colors, and dig by hand near the lines.
+
+106
+00:06:36,657 --> 00:06:37,967
+Every single time.
+
+107
+00:06:39,067 --> 00:06:44,467
+That's every utility marking. Now, here's what's coming up in the next episode.
+
+108
+00:06:44,667 --> 00:06:49,253
+Next time, we're looking at the scale experts use to rate nuclear accidents,
+
+109
+00:06:49,253 --> 00:06:50,400
+from zero to seven.
+
+110
+00:06:50,633 --> 00:06:55,267
+From a tiny glitch at a power plant, all the way up to a full-scale disaster.
+
+111
+00:06:55,467 --> 00:07:01,069
+Only two accidents in history have ever reached level 7. Can you name them both?
+
+112
+00:07:01,069 --> 00:07:03,100
+Find out in the next episode.
+
+113
+00:07:03,867 --> 00:07:08,699
+That's a wrap on utility markings. Thanks for watching, and remember:
+
+114
+00:07:08,699 --> 00:07:10,100
+call before you dig.

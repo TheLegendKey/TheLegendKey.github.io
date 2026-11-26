@@ -1,0 +1,607 @@
+1
+00:00:00,367 --> 00:00:04,642
+Take the cover off any light switch, and you'll find a little bundle of colored
+
+2
+00:00:04,642 --> 00:00:04,967
+wires.
+
+3
+00:00:05,200 --> 00:00:11,400
+Black, brown, blue, green and yellow, white, red, and sometimes just bare copper.
+
+4
+00:00:11,600 --> 00:00:15,874
+And here's the crazy part. The same color can mean the exact opposite,
+
+5
+00:00:15,874 --> 00:00:18,133
+depending on which country you're in.
+
+6
+00:00:18,367 --> 00:00:22,267
+One of these wires even stays live when the light is switched off.
+
+7
+00:00:22,467 --> 00:00:27,133
+So today, we're going through every wire color in the world's main color codes.
+
+8
+00:00:27,333 --> 00:00:30,204
+What each color means, where you'll find it,
+
+9
+00:00:30,204 --> 00:00:33,467
+and the one rule that beats every color. Let's go.
+
+10
+00:00:33,700 --> 00:00:36,726
+Whether you're in Toronto, London, Sydney or Berlin,
+
+11
+00:00:36,726 --> 00:00:40,567
+by the end of this video you'll know exactly what your wires mean.
+
+12
+00:00:41,333 --> 00:00:47,000
+Let's start with black. And black is the perfect example of how confusing this gets.
+
+13
+00:00:47,200 --> 00:00:51,100
+In the United States and Canada, black is the main hot wire.
+
+14
+00:00:51,300 --> 00:00:55,338
+It carries around a hundred and twenty volts from the breaker panel to your
+
+15
+00:00:55,338 --> 00:00:56,900
+switches, outlets and lights.
+
+16
+00:00:57,133 --> 00:01:00,633
+Now, here's the wire that stays live with the light off.
+
+17
+00:01:00,867 --> 00:01:03,336
+A switch only cuts the hot wire after it.
+
+18
+00:01:03,336 --> 00:01:08,033
+So the black wire coming from the panel is still live, right up to the switch.
+
+19
+00:01:08,233 --> 00:01:12,800
+Which is why electricians always turn off the breaker, and never trust the switch.
+
+20
+00:01:13,033 --> 00:01:16,528
+In a typical switch box, one black wire comes from the panel,
+
+21
+00:01:16,528 --> 00:01:18,533
+and the other runs up to the light.
+
+22
+00:01:18,733 --> 00:01:22,567
+Cross the Atlantic, though, and black changes jobs.
+
+23
+00:01:22,767 --> 00:01:28,493
+Under the international IEC code, black is the second phase of three-phase power.
+
+24
+00:01:28,493 --> 00:01:29,200
+Still hot.
+
+25
+00:01:29,433 --> 00:01:34,592
+But in older British homes, wired before 2004, black was the neutral.
+
+26
+00:01:34,592 --> 00:01:37,133
+Same color, totally different job.
+
+27
+00:01:37,900 --> 00:01:44,067
+Brown. If you live in the UK, Europe, or most of the world, this is your live wire.
+
+28
+00:01:44,267 --> 00:01:49,333
+In the UK, brown replaced the old red as the live wire in 2004.
+
+29
+00:01:49,567 --> 00:01:53,700
+It carries two hundred and thirty volts from the fuse box to your sockets.
+
+30
+00:01:53,900 --> 00:01:57,900
+In a switch or a socket, brown always lands on the live terminal.
+
+31
+00:01:58,133 --> 00:02:01,733
+And in three-phase installations, brown is phase one.
+
+32
+00:02:01,967 --> 00:02:05,936
+The same harmonised colors are used right across Europe, so a German,
+
+33
+00:02:05,936 --> 00:02:09,100
+French or Italian socket is wired exactly the same way.
+
+34
+00:02:09,333 --> 00:02:15,067
+Now jump back to America. In big commercial buildings, brown means something else.
+
+35
+00:02:15,267 --> 00:02:18,322
+It's the first phase of four-hundred-and-eighty-volt power,
+
+36
+00:02:18,322 --> 00:02:21,533
+the kind that runs factories and big rooftop air conditioners.
+
+37
+00:02:21,733 --> 00:02:26,033
+Either way, brown is hot. Treat it with respect.
+
+38
+00:02:26,800 --> 00:02:31,033
+Blue. And this is where it gets genuinely dangerous.
+
+39
+00:02:31,267 --> 00:02:34,219
+In the international code, blue is the neutral.
+
+40
+00:02:34,219 --> 00:02:37,233
+The wire that carries current back to the panel.
+
+41
+00:02:37,467 --> 00:02:40,533
+But in North America, blue is a hot wire.
+
+42
+00:02:40,767 --> 00:02:44,021
+There, it's used for travelers between three-way switches,
+
+43
+00:02:44,021 --> 00:02:46,433
+and as the third phase in commercial power.
+
+44
+00:02:46,667 --> 00:02:50,694
+In American buildings, you'll mostly find blue inside metal conduit,
+
+45
+00:02:50,694 --> 00:02:52,767
+rather than in regular house cable.
+
+46
+00:02:53,000 --> 00:02:57,300
+So picture an electrician trained in Europe, working on an American panel.
+
+47
+00:02:57,533 --> 00:03:03,233
+To them, blue looks harmless. In reality, it could be carrying full voltage.
+
+48
+00:03:03,467 --> 00:03:07,833
+That's exactly why you should never identify a wire by its color alone.
+
+49
+00:03:08,567 --> 00:03:11,864
+Green and yellow. Finally, some good news.
+
+50
+00:03:11,864 --> 00:03:15,633
+This one means almost the same thing everywhere.
+
+51
+00:03:15,867 --> 00:03:20,467
+It's the protective earth, or the ground. Your safety net.
+
+52
+00:03:20,700 --> 00:03:23,361
+The two colors together are easy to recognize,
+
+53
+00:03:23,361 --> 00:03:25,733
+even for many people who are color-blind.
+
+54
+00:03:25,933 --> 00:03:31,567
+In normal use, it carries no current at all. It just sits there, waiting.
+
+55
+00:03:31,767 --> 00:03:34,753
+But if a live wire comes loose and touches a metal case,
+
+56
+00:03:34,753 --> 00:03:38,433
+the earth gives that current an easy way home, and the breaker trips.
+
+57
+00:03:38,667 --> 00:03:43,374
+In the UK and Europe, that has to happen in under half a second on a normal socket
+
+58
+00:03:43,374 --> 00:03:43,833
+circuit.
+
+59
+00:03:44,067 --> 00:03:47,988
+In North America, the ground is plain green, or bare copper.
+
+60
+00:03:47,988 --> 00:03:50,733
+Green with a yellow stripe is allowed too.
+
+61
+00:03:50,933 --> 00:03:54,600
+Without a working earth, that metal case would simply stay live,
+
+62
+00:03:54,600 --> 00:03:56,433
+waiting for someone to touch it.
+
+63
+00:03:57,167 --> 00:04:01,467
+White. In the US and Canada, this is the neutral.
+
+64
+00:04:01,700 --> 00:04:05,467
+It carries current back to the panel, and completes the circuit.
+
+65
+00:04:05,667 --> 00:04:08,314
+So whenever something on that circuit is running,
+
+66
+00:04:08,314 --> 00:04:10,800
+current is flowing through the white wire too.
+
+67
+00:04:11,000 --> 00:04:14,600
+Which means yes, a neutral can absolutely shock you.
+
+68
+00:04:14,833 --> 00:04:20,133
+Now watch out for this one. A white wire, wrapped in black or red tape.
+
+69
+00:04:20,333 --> 00:04:25,700
+That tape means the wire has been re-marked. It's actually being used as a hot.
+
+70
+00:04:25,933 --> 00:04:31,133
+In some three-way switch setups, a re-marked white wire even works as a traveler.
+
+71
+00:04:31,333 --> 00:04:34,267
+You'll see it all the time in older switch loops.
+
+72
+00:04:35,033 --> 00:04:40,667
+Red. And red has had three different jobs, depending on where, and when.
+
+73
+00:04:40,900 --> 00:04:44,067
+In North America, red is the second hot wire.
+
+74
+00:04:44,300 --> 00:04:49,394
+Dryers, ovens and water heaters run on two hundred and forty volts.
+
+75
+00:04:49,394 --> 00:04:52,967
+So they need two hot wires: one black, one red.
+
+76
+00:04:53,167 --> 00:04:58,067
+Red also links smoke alarms together, so when one goes off, they all go off.
+
+77
+00:04:58,300 --> 00:05:02,600
+It's also often the switched wire that runs up to a ceiling fan or a light.
+
+78
+00:05:02,800 --> 00:05:07,233
+In older British homes, red was the live wire, until brown took over.
+
+79
+00:05:07,467 --> 00:05:12,298
+And in Australia and New Zealand, red is still the standard color for the active,
+
+80
+00:05:12,298 --> 00:05:13,133
+or live, wire.
+
+81
+00:05:13,367 --> 00:05:18,200
+So wherever you are, red means one thing. Treat it as live.
+
+82
+00:05:18,967 --> 00:05:22,567
+Gray. Another color with a double life.
+
+83
+00:05:22,767 --> 00:05:27,418
+In American commercial buildings, gray is a neutral, used for the higher-voltage,
+
+84
+00:05:27,418 --> 00:05:29,600
+two-seventy-seven, four-eighty system.
+
+85
+00:05:29,833 --> 00:05:34,433
+That way, two systems sharing the same box can't get their neutrals mixed up.
+
+86
+00:05:34,633 --> 00:05:39,200
+But under the international code, grey is the third phase of three-phase power.
+
+87
+00:05:39,433 --> 00:05:41,567
+And that's a live conductor.
+
+88
+00:05:41,767 --> 00:05:45,007
+So a gray wire could be a neutral, or it could be a phase,
+
+89
+00:05:45,007 --> 00:05:47,800
+with four hundred volts between it and the others.
+
+90
+00:05:48,567 --> 00:05:53,533
+Orange and yellow. Mostly something you'll find in commercial buildings.
+
+91
+00:05:53,733 --> 00:05:58,200
+In older American buildings with a delta system, orange marks the high leg.
+
+92
+00:05:58,433 --> 00:06:00,689
+Electricians also call it the stinger leg,
+
+93
+00:06:00,689 --> 00:06:03,267
+because it bites people who aren't expecting it.
+
+94
+00:06:03,500 --> 00:06:06,742
+One phase sits at about two hundred and eight volts to ground,
+
+95
+00:06:06,742 --> 00:06:08,833
+instead of the usual hundred and twenty.
+
+96
+00:06:09,033 --> 00:06:12,122
+Connect a hundred-and-twenty-volt device to it by mistake,
+
+97
+00:06:12,122 --> 00:06:13,933
+and it can be destroyed instantly.
+
+98
+00:06:14,167 --> 00:06:18,633
+That's why the US electrical code requires the high leg to be marked orange.
+
+99
+00:06:18,867 --> 00:06:21,870
+And in four-hundred-and-eighty-volt systems, brown,
+
+100
+00:06:21,870 --> 00:06:24,167
+orange and yellow are the three phases.
+
+101
+00:06:24,400 --> 00:06:28,433
+Yellow also shows up as a traveler wire in some switch setups.
+
+102
+00:06:29,200 --> 00:06:33,600
+And finally, bare copper. No insulation at all.
+
+103
+00:06:33,833 --> 00:06:37,767
+In American house cable, the ground wire is usually bare.
+
+104
+00:06:38,000 --> 00:06:43,233
+Inside metal conduit, though, the ground is often a green insulated wire instead.
+
+105
+00:06:43,467 --> 00:06:46,703
+It's bonded to every metal box, fixture and the panel,
+
+106
+00:06:46,703 --> 00:06:49,100
+so all the metal is tied back to ground.
+
+107
+00:06:49,333 --> 00:06:52,088
+In the UK, twin-and-earth cable has a bare earth too,
+
+108
+00:06:52,088 --> 00:06:55,933
+but it must be covered with a green-and-yellow sleeve at every connection.
+
+109
+00:06:56,167 --> 00:06:59,966
+And if you ever open a box and find no ground wire at all,
+
+110
+00:06:59,966 --> 00:07:03,700
+that usually means older wiring. Worth having it checked.
+
+111
+00:07:04,467 --> 00:07:07,967
+Before we wrap up, let's go around the rest of the world.
+
+112
+00:07:08,200 --> 00:07:11,415
+Russia uses the same international colors as Europe.
+
+113
+00:07:11,415 --> 00:07:14,816
+Brown, black and grey for the phases, blue for neutral,
+
+114
+00:07:14,816 --> 00:07:16,733
+and green and yellow for earth.
+
+115
+00:07:16,967 --> 00:07:21,551
+But in older Soviet-era buildings, you'll often find aluminium wires that are all
+
+116
+00:07:21,551 --> 00:07:22,400
+the same color.
+
+117
+00:07:22,600 --> 00:07:25,795
+Most of Africa uses the international colors too.
+
+118
+00:07:25,795 --> 00:07:30,033
+Brown for live, blue for neutral, and green and yellow for earth.
+
+119
+00:07:30,267 --> 00:07:33,852
+But many older buildings, especially in former British colonies,
+
+120
+00:07:33,852 --> 00:07:35,700
+still have the old red and black.
+
+121
+00:07:35,933 --> 00:07:40,452
+And in South Africa, red for live and black for neutral are still very common,
+
+122
+00:07:40,452 --> 00:07:41,900
+alongside brown and blue.
+
+123
+00:07:42,100 --> 00:07:45,312
+In South America, Brazil marks the neutral in light blue,
+
+124
+00:07:45,312 --> 00:07:49,933
+the earth in green and yellow, and the phases in other colors, often black or red.
+
+125
+00:07:50,167 --> 00:07:54,965
+Argentina follows the international style, with brown, black and red as the phases,
+
+126
+00:07:54,965 --> 00:07:56,700
+and light blue as the neutral.
+
+127
+00:07:56,933 --> 00:08:01,467
+In Japan, black is live, white is neutral, and green is earth.
+
+128
+00:08:01,667 --> 00:08:06,485
+China uses yellow, green and red for the three phases, light blue for neutral,
+
+129
+00:08:06,485 --> 00:08:08,400
+and green and yellow for earth.
+
+130
+00:08:08,633 --> 00:08:13,626
+And in India, older wiring traditionally uses red, yellow and blue for the phases,
+
+131
+00:08:13,626 --> 00:08:16,000
+black for neutral, and green for earth.
+
+132
+00:08:16,233 --> 00:08:21,483
+And some countries, like Chile and Colombia, have their own national codes again.
+
+133
+00:08:21,483 --> 00:08:24,400
+So wherever you live, check your local rules.
+
+134
+00:08:25,133 --> 00:08:29,733
+So here's the catch. And it's the most important part of this video.
+
+135
+00:08:29,967 --> 00:08:33,567
+Colors are a code. Not a guarantee.
+
+136
+00:08:33,800 --> 00:08:39,100
+Old houses, past renovations and do-it-yourself jobs break the rules all the time.
+
+137
+00:08:39,300 --> 00:08:43,700
+And as you've seen, the same color can mean opposite things in different countries.
+
+138
+00:08:43,933 --> 00:08:46,800
+So the only rule that always works is this.
+
+139
+00:08:47,033 --> 00:08:53,400
+Turn off the breaker. Test the wire with a voltage tester. And only then, touch it.
+
+140
+00:08:53,600 --> 00:08:57,199
+Even experienced electricians test wires they installed themselves,
+
+141
+00:08:57,199 --> 00:09:00,100
+because someone else may have changed something since.
+
+142
+00:09:00,333 --> 00:09:05,033
+And here's the scariest number in this video. Fifty milliamps.
+
+143
+00:09:05,267 --> 00:09:10,344
+That's fifty thousandths of an amp. A normal household circuit can deliver hundreds
+
+144
+00:09:10,344 --> 00:09:11,200
+of times more.
+
+145
+00:09:12,300 --> 00:09:17,433
+That's every wire color. Now, here's what's coming up in the next episode.
+
+146
+00:09:17,667 --> 00:09:22,567
+Next time, we're hitting the road. Emergency vehicle lights.
+
+147
+00:09:22,767 --> 00:09:25,980
+Red, blue, amber, green, and even purple.
+
+148
+00:09:25,980 --> 00:09:31,467
+One of those colors has nothing to do with police, fire or ambulances.
+
+149
+00:09:31,700 --> 00:09:36,288
+It means a funeral is passing. Can you guess which color it is?
+
+150
+00:09:36,288 --> 00:09:38,400
+Find out in the next episode.
+
+151
+00:09:39,167 --> 00:09:45,004
+And that's a wrap. Thanks so much for watching, and stay safe around those wires.
+
+152
+00:09:45,004 --> 00:09:46,733
+See you in the next one.

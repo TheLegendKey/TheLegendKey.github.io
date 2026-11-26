@@ -1,0 +1,459 @@
+1
+00:00:00,367 --> 00:00:05,801
+White, yellow, red, blue, green. Every road is covered in painted lines,
+
+2
+00:00:05,801 --> 00:00:08,367
+and every color is an instruction.
+
+3
+00:00:08,600 --> 00:00:13,133
+Drivers read them at speed, without even thinking, hundreds of times a day.
+
+4
+00:00:13,367 --> 00:00:16,047
+But the colors change from country to country.
+
+5
+00:00:16,047 --> 00:00:20,067
+A double yellow line in Texas doesn't mean the same as one in London.
+
+6
+00:00:20,267 --> 00:00:23,229
+And most road paint is mixed with tiny glass beads.
+
+7
+00:00:23,229 --> 00:00:25,553
+They bounce your headlights back at you,
+
+8
+00:00:25,553 --> 00:00:28,167
+which is why the lines seem to glow at night.
+
+9
+00:00:28,400 --> 00:00:34,472
+And those lines matter. Road crashes kill about 1.19 million people around the world
+
+10
+00:00:34,472 --> 00:00:35,267
+every year.
+
+11
+00:00:35,467 --> 00:00:37,767
+So let's go through every color.
+
+12
+00:00:38,500 --> 00:00:42,200
+White. The most common marking on Earth.
+
+13
+00:00:42,433 --> 00:00:47,100
+In the US and Canada, white lines separate lanes going in the same direction.
+
+14
+00:00:47,300 --> 00:00:50,366
+A dashed white line means you can change lanes.
+
+15
+00:00:50,366 --> 00:00:54,933
+A solid white line means lane changes are discouraged, or even banned.
+
+16
+00:00:55,167 --> 00:01:00,100
+White also marks the edge of the road, stop lines, and pedestrian crossings.
+
+17
+00:01:00,333 --> 00:01:05,841
+A row of white triangles across your lane, called shark's teeth, means give way.
+
+18
+00:01:05,841 --> 00:01:07,700
+The points always face you.
+
+19
+00:01:07,900 --> 00:01:11,033
+And rumble strips, cut or raised along the edge line,
+
+20
+00:01:11,033 --> 00:01:14,167
+make a loud noise when tired drivers drift onto them.
+
+21
+00:01:14,400 --> 00:01:18,998
+And in most of Europe, Africa and Australia, white is used for almost everything,
+
+22
+00:01:18,998 --> 00:01:21,667
+including the line between opposite directions.
+
+23
+00:01:22,400 --> 00:01:27,167
+Yellow. In the Americas, it means traffic coming the other way.
+
+24
+00:01:27,400 --> 00:01:31,972
+In the US and Canada, a yellow line always separates traffic moving in opposite
+
+25
+00:01:31,972 --> 00:01:34,461
+directions. If there's yellow on your left,
+
+26
+00:01:34,461 --> 00:01:36,833
+the cars beyond it are coming toward you.
+
+27
+00:01:37,067 --> 00:01:41,780
+That's the answer from last episode. Yellow lets drivers tell, at a glance,
+
+28
+00:01:41,780 --> 00:01:45,300
+whether a road is two-way, even at night or in the rain.
+
+29
+00:01:45,500 --> 00:01:50,379
+Yellow center lines became the national standard in the US in 1971.
+
+30
+00:01:50,379 --> 00:01:53,000
+Before that, many states used white.
+
+31
+00:01:53,233 --> 00:01:58,123
+The idea of a center line goes back to 1911, when a road commission in Wayne County,
+
+32
+00:01:58,123 --> 00:02:01,033
+Michigan, painted one on a busy road near Detroit.
+
+33
+00:02:01,267 --> 00:02:04,947
+A dashed yellow line means you may pass, when it's safe.
+
+34
+00:02:04,947 --> 00:02:08,233
+A solid yellow line on your side means no passing.
+
+35
+00:02:08,433 --> 00:02:11,470
+Brazil and much of South America follow the same idea:
+
+36
+00:02:11,470 --> 00:02:14,900
+yellow for opposite directions, white for the same direction.
+
+37
+00:02:15,133 --> 00:02:19,768
+China uses yellow center lines too, to separate traffic going in opposite
+
+38
+00:02:19,768 --> 00:02:20,467
+directions.
+
+39
+00:02:20,667 --> 00:02:25,567
+In Europe, Norway and Finland stand out, with yellow center lines of their own.
+
+40
+00:02:26,300 --> 00:02:31,433
+Double yellow. Two very different meanings, depending on where you are.
+
+41
+00:02:31,633 --> 00:02:35,829
+In the US, two solid yellow lines down the middle mean no passing,
+
+42
+00:02:35,829 --> 00:02:37,100
+in either direction.
+
+43
+00:02:37,300 --> 00:02:42,093
+In most states, you can still cross them to turn left into a driveway.
+
+44
+00:02:42,093 --> 00:02:43,600
+But never to overtake.
+
+45
+00:02:43,833 --> 00:02:47,578
+But in Britain, double yellow lines run along the edge of the road,
+
+46
+00:02:47,578 --> 00:02:49,367
+and mean no waiting at any time.
+
+47
+00:02:49,600 --> 00:02:54,367
+And a single yellow line means no waiting during the times shown on a nearby sign.
+
+48
+00:02:54,600 --> 00:02:58,552
+And a yellow criss-cross box at a junction means: don't enter it,
+
+49
+00:02:58,552 --> 00:03:00,133
+unless your exit is clear.
+
+50
+00:03:00,867 --> 00:03:04,700
+Red. Usually: don't even stop here.
+
+51
+00:03:04,900 --> 00:03:09,844
+In London, red lines mark red routes, busy roads where stopping is restricted.
+
+52
+00:03:09,844 --> 00:03:13,900
+Double red means no stopping at any time, not even for a second.
+
+53
+00:03:14,100 --> 00:03:18,867
+In California, a red curb means no stopping, standing or parking.
+
+54
+00:03:19,067 --> 00:03:24,248
+Red pavement is also used for bus lanes, in London, New York and many other cities,
+
+55
+00:03:24,248 --> 00:03:25,933
+so drivers can't miss them.
+
+56
+00:03:26,167 --> 00:03:30,667
+But in the Netherlands, red asphalt means something else again: a bike path.
+
+57
+00:03:31,433 --> 00:03:35,000
+Blue. Parking, with conditions.
+
+58
+00:03:35,233 --> 00:03:40,033
+In the US, blue marks parking spaces reserved for drivers with disabilities.
+
+59
+00:03:40,267 --> 00:03:43,667
+And a blue curb in California means the same thing.
+
+60
+00:03:43,900 --> 00:03:46,786
+But in Italy, blue lines mean paid parking.
+
+61
+00:03:46,786 --> 00:03:52,424
+White lines are usually free, and yellow lines are reserved, for residents, loading,
+
+62
+00:03:52,424 --> 00:03:53,767
+or disabled drivers.
+
+63
+00:03:53,967 --> 00:03:57,235
+And in many European towns, a blue zone means free parking,
+
+64
+00:03:57,235 --> 00:04:01,667
+but only if you leave a parking disc on the dashboard, showing when you arrived.
+
+65
+00:04:02,400 --> 00:04:05,567
+Green. Space for bikes.
+
+66
+00:04:05,800 --> 00:04:10,900
+In the US, green paint marks bike lanes, especially where cars might cross them.
+
+67
+00:04:11,100 --> 00:04:16,256
+Green-colored bike lanes got official approval from US federal highway officials in
+
+68
+00:04:16,256 --> 00:04:16,567
+2011.
+
+69
+00:04:16,800 --> 00:04:21,633
+And in California, a green curb means short-term parking, with a time limit.
+
+70
+00:04:21,867 --> 00:04:25,523
+In Copenhagen, bike crossings at busy junctions are painted blue,
+
+71
+00:04:25,523 --> 00:04:28,167
+so drivers turning across them can't miss them.
+
+72
+00:04:28,900 --> 00:04:32,467
+Road works. The temporary colors.
+
+73
+00:04:32,700 --> 00:04:36,974
+When a road is being repaired, many countries paint temporary lines in a different
+
+74
+00:04:36,974 --> 00:04:39,267
+color, so drivers know which ones to follow.
+
+75
+00:04:39,500 --> 00:04:42,617
+In Germany and Austria, temporary lines are yellow,
+
+76
+00:04:42,617 --> 00:04:44,633
+and they override the white ones.
+
+77
+00:04:44,867 --> 00:04:49,567
+In the US, the color of work zones is orange, from the cones to the signs.
+
+78
+00:04:49,800 --> 00:04:54,007
+And a work zone is the one place where yellow lines in Europe can mean the exact
+
+79
+00:04:54,007 --> 00:04:55,900
+opposite of yellow lines in America.
+
+80
+00:04:56,633 --> 00:05:00,367
+And finally, the lights in the road: cat's eyes.
+
+81
+00:05:00,600 --> 00:05:05,872
+They were invented in 1934 by Percy Shaw, a road contractor from Halifax,
+
+82
+00:05:05,872 --> 00:05:06,667
+in England.
+
+83
+00:05:06,867 --> 00:05:09,438
+On British motorways, they're color-coded.
+
+84
+00:05:09,438 --> 00:05:13,541
+White marks the lanes, red the left edge, and amber the right edge,
+
+85
+00:05:13,541 --> 00:05:15,500
+next to the central reservation.
+
+86
+00:05:15,700 --> 00:05:19,660
+Green marks the places where you can leave or join the main carriageway,
+
+87
+00:05:19,660 --> 00:05:21,200
+like slip roads and lay-bys.
+
+88
+00:05:21,433 --> 00:05:26,240
+So even in total darkness, a British driver can tell exactly where they are on the
+
+89
+00:05:26,240 --> 00:05:26,533
+road.
+
+90
+00:05:26,733 --> 00:05:30,132
+In the US, raised reflective markers do a similar job.
+
+91
+00:05:30,132 --> 00:05:34,033
+And if they glow red at you, you may be driving the wrong way.
+
+92
+00:05:34,800 --> 00:05:39,200
+Around the world, the basics are similar, but the details are local.
+
+93
+00:05:39,433 --> 00:05:44,100
+In Japan, a solid yellow center line means you must not cross it to overtake.
+
+94
+00:05:44,333 --> 00:05:47,570
+In South Africa, a yellow line marks the edge of the road,
+
+95
+00:05:47,570 --> 00:05:51,867
+and slower drivers often move over onto the shoulder to let faster cars pass.
+
+96
+00:05:52,067 --> 00:05:57,033
+In Australia, a continuous yellow line along the edge of the road means no stopping.
+
+97
+00:05:57,267 --> 00:06:00,973
+In Russia, a yellow line along the curb also means no stopping,
+
+98
+00:06:00,973 --> 00:06:05,033
+and a yellow zigzag marks a bus stop, where other cars must not stop.
+
+99
+00:06:05,267 --> 00:06:10,100
+In Switzerland, pedestrian crossings themselves are painted yellow, not white.
+
+100
+00:06:10,333 --> 00:06:14,919
+And in Britain, white zigzags near a pedestrian crossing mean no parking,
+
+101
+00:06:14,919 --> 00:06:16,867
+no stopping, and no overtaking.
+
+102
+00:06:17,633 --> 00:06:19,533
+So here's the catch.
+
+103
+00:06:19,733 --> 00:06:24,200
+Road markings are a language, but every country speaks its own dialect.
+
+104
+00:06:24,400 --> 00:06:30,033
+A blue line in Italy says pay. In America, blue is for disabled parking.
+
+105
+00:06:30,233 --> 00:06:35,100
+So before you drive abroad, take five minutes to learn the local markings.
+
+106
+00:06:35,100 --> 00:06:37,533
+It could save you a fine, or a crash.
+
+107
+00:06:38,633 --> 00:06:43,767
+That's every road marking. Now, here's what's coming up in the next episode.
+
+108
+00:06:44,000 --> 00:06:49,030
+Next time, we're heading out to sea, to decode the buoys that guide every ship into
+
+109
+00:06:49,030 --> 00:06:49,333
+port.
+
+110
+00:06:49,533 --> 00:06:52,933
+Red, green, yellow and black. And here's the twist:
+
+111
+00:06:52,933 --> 00:06:56,800
+red means opposite things in different parts of the world.
+
+112
+00:06:57,000 --> 00:07:01,111
+So, do you keep a red buoy on your left, or on your right?
+
+113
+00:07:01,111 --> 00:07:03,167
+Find out in the next episode.
+
+114
+00:07:03,933 --> 00:07:08,869
+That's a wrap on road markings. Thanks for watching, and drive safe out there,
+
+115
+00:07:08,869 --> 00:07:10,767
+wherever the lines are yellow.
